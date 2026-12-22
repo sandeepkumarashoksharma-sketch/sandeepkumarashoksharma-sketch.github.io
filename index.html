@@ -1,507 +1,821 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Global Food Compliance Partners provides food regulatory affairs, food safety, quality assurance, audit readiness and international compliance support.">
+  <meta name="theme-color" content="#073b32">
+  <title>Global Food Compliance Partners | Food Safety & Regulatory Compliance</title>
 
-<title>Global Food Compliance Partners | Food Safety & Regulatory Consultancy</title>
+  <style>
+    :root {
+      --green: #073b32;
+      --green2: #0c5948;
+      --gold: #e5b43b;
+      --ink: #20332e;
+      --muted: #60716b;
+      --pale: #f2f7f4;
+      --white: #fff;
+      --shadow: 0 12px 32px rgba(7,59,50,.10);
+      --radius: 18px;
+    }
 
-<meta name="description" content="Professional food safety, regulatory affairs, quality assurance and international compliance consultancy.">
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      line-height: 1.65;
+    }
 
-html {
-    scroll-behavior: smooth;
-}
+    a { color: inherit; }
 
-body {
-    font-family: Arial, sans-serif;
-    color: #263445;
-    line-height: 1.7;
-    background: #ffffff;
-}
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
 
-header {
-    background: #103b32;
-    color: white;
-    padding: 20px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-.logo {
-    font-size: 22px;
-    font-weight: bold;
-}
-
-.tagline {
-    font-size: 12px;
-    color: #d7e9df;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 18px;
-    font-size: 14px;
-}
-
-.hero {
-    background: linear-gradient(90deg, rgba(8,35,29,.88), rgba(8,35,29,.48)),
-    url("https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1800&q=85") center/cover;
-    min-height: 510px;
-    display: flex;
-    align-items: center;
-    padding: 70px 8%;
-    color: white;
-}
-
-.hero-content {
-    max-width: 700px;
-}
-
-.hero h1 {
-    font-size: 45px;
-    line-height: 1.2;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    font-size: 18px;
-    margin-bottom: 30px;
-}
-
-.button {
-    display: inline-block;
-    background: #d6a83c;
-    color: #142c25;
-    padding: 13px 25px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-}
-
-section {
-    padding: 70px 8%;
-}
-
-.section-title {
-    text-align: center;
-    font-size: 32px;
-    color: #103b32;
-    margin-bottom: 35px;
-}
-
-.about {
-    background: #f5f8f6;
-}
-
-.about-content {
-    max-width: 950px;
-    margin: auto;
-    text-align: center;
-    font-size: 17px;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 24px;
-}
-
-.card {
-    background: white;
-    padding: 28px;
-    border-radius: 9px;
-    box-shadow: 0 4px 18px rgba(0,0,0,.08);
-    border-top: 4px solid #d6a83c;
-}
-
-.card h3 {
-    color: #103b32;
-    margin-bottom: 14px;
-}
-
-.card ul {
-    padding-left: 20px;
-}
-
-.card li {
-    margin-bottom: 7px;
-}
-
-.services {
-    background: #ffffff;
-}
-
-.industries {
-    background: #f5f8f6;
-}
-
-.why {
-    background: #103b32;
-    color: white;
-    text-align: center;
-}
-
-.why .section-title {
-    color: white;
-}
-
-.why p {
-    max-width: 900px;
-    margin: auto;
-    font-size: 18px;
-}
-
-.approach-card {
-    text-align: center;
-    background: #f5f8f6;
-    padding: 25px;
-    border-radius: 8px;
-}
-
-.number {
-    font-size: 30px;
-    font-weight: bold;
-    color: #c99b2e;
-}
-
-.contact {
-    background: #f5f8f6;
-    text-align: center;
-}
-
-.contact-details {
-    margin: 25px auto;
-    line-height: 2;
-}
-
-.contact a {
-    color: #103b32;
-    font-weight: bold;
-}
-
-footer {
-    background: #09271f;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    font-size: 14px;
-}
-
-.whatsapp {
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    background: #25D366;
-    color: white;
-    padding: 14px 20px;
-    border-radius: 35px;
-    text-decoration: none;
-    font-weight: bold;
-    box-shadow: 0 3px 12px rgba(0,0,0,.2);
-}
-
-@media(max-width: 700px) {
     header {
-        display: block;
-        text-align: center;
+      background: var(--green);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 4px 18px #0002;
+    }
+
+    .nav {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      text-decoration: none;
+      display: block;
+      font-weight: 800;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    .brand small {
+      display: block;
+      color: #d7e7df;
+      font-size: 11px;
+      font-weight: 400;
+      margin-top: 6px;
     }
 
     nav {
-        margin-top: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
     }
 
     nav a {
-        display: inline-block;
-        margin: 5px;
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
     }
 
-    .hero h1 {
-        font-size: 32px;
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      color: white;
+      min-height: 570px;
+      display: grid;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(4,35,29,.92), rgba(4,35,29,.66) 52%, rgba(4,35,29,.18)),
+        url('https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=2000&q=85') center/cover;
+    }
+
+    .hero-content {
+      max-width: 720px;
+      padding: 90px 0;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5vw, 62px);
+      line-height: 1.08;
+      margin: 14px 0 22px;
     }
 
     .hero p {
-        font-size: 16px;
+      font-size: 19px;
+      max-width: 650px;
+      color: #f0f5f2;
     }
 
-    section {
-        padding: 50px 6%;
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: #17342b;
+      padding: 13px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      margin: 12px 10px 0 0;
     }
-}
-</style>
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid white;
+      color: white;
+    }
+
+    section { padding: 82px 0; }
+
+    .section-head {
+      max-width: 760px;
+      margin: 0 auto 38px;
+      text-align: center;
+    }
+
+    .section-head h2 {
+      color: var(--green);
+      font-size: clamp(29px, 3vw, 39px);
+      line-height: 1.2;
+      margin: 8px 0 12px;
+    }
+
+    .section-head p { color: var(--muted); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .photo {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .about-copy h2 {
+      color: var(--green);
+      font-size: 36px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .stat {
+      background: var(--pale);
+      padding: 17px;
+      border-radius: 12px;
+      border-left: 4px solid var(--gold);
+    }
+
+    .stat strong {
+      display: block;
+      color: var(--green);
+      font-size: 18px;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .soft { background: var(--pale); }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid #e6eee9;
+    }
+
+    .card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-body { padding: 22px; }
+
+    .card h3 {
+      color: var(--green);
+      font-size: 19px;
+      margin: 0 0 10px;
+    }
+
+    .card ul {
+      padding-left: 19px;
+      color: #42564e;
+      font-size: 13px;
+    }
+
+    .card li { margin: 5px 0; }
+
+    .industry-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .industry {
+      position: relative;
+      min-height: 220px;
+      border-radius: 15px;
+      overflow: hidden;
+      color: white;
+      display: flex;
+      align-items: end;
+      background-size: cover;
+      background-position: center;
+      box-shadow: var(--shadow);
+    }
+
+    .industry:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(2,31,25,.9), rgba(2,31,25,.05));
+    }
+
+    .industry div {
+      position: relative;
+      padding: 22px;
+    }
+
+    .industry h3 { margin: 0 0 4px; }
+
+    .industry p {
+      margin: 0;
+      font-size: 13px;
+      color: #edf5f0;
+    }
+
+    .why {
+      background: var(--green);
+      color: white;
+    }
+
+    .why .section-head h2,
+    .why .section-head p {
+      color: white;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .why-item {
+      border: 1px solid #ffffff38;
+      border-radius: 14px;
+      padding: 22px;
+      background: #ffffff0b;
+    }
+
+    .why-item strong {
+      color: var(--gold);
+      display: block;
+      font-size: 17px;
+      margin-bottom: 5px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .step {
+      background: var(--pale);
+      border-radius: 14px;
+      padding: 22px;
+    }
+
+    .step b {
+      color: var(--green2);
+      font-size: 30px;
+      display: block;
+    }
+
+    .step h3 { color: var(--green); }
+
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .contact-panel {
+      background: var(--green);
+      color: white;
+      border-radius: var(--radius);
+      padding: 34px;
+    }
+
+    .contact-panel h2 {
+      margin-top: 0;
+      font-size: 32px;
+    }
+
+    .contact-panel a { color: white; }
+
+    .contact-photo {
+      width: 100%;
+      height: 100%;
+      min-height: 330px;
+      object-fit: cover;
+      border-radius: var(--radius);
+    }
+
+    footer {
+      background: #052920;
+      color: #d9e8e0;
+      text-align: center;
+      padding: 24px 5%;
+      font-size: 13px;
+    }
+
+    .float-wa {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 30;
+      background: #1eae5a;
+      color: white;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 13px 18px;
+      border-radius: 40px;
+      box-shadow: 0 6px 20px #0003;
+    }
+
+    @media (max-width: 850px) {
+      .nav {
+        padding: 16px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav { gap: 13px; }
+
+      .about-grid,
+      .contact-wrap { grid-template-columns: 1fr; }
+
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 580px) {
+      .cards,
+      .industry-grid,
+      .why-grid,
+      .steps,
+      .stats { grid-template-columns: 1fr; }
+
+      .hero { min-height: 520px; }
+      .hero-content { padding: 70px 0; }
+      .hero p { font-size: 16px; }
+      section { padding: 58px 0; }
+      .photo { height: 270px; }
+      nav a { font-size: 13px; }
+      .float-wa { right: 12px; bottom: 12px; }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-    <div>
-        <div class="logo">Global Food Compliance Partners</div>
-        <div class="tagline">Your Partner in Food Safety, Quality & Regulatory Compliance</div>
-    </div>
+  <div class="container nav">
+    <a class="brand" href="#home">
+      Global Food Compliance Partners
+      <small>Your Partner in Food Safety, Quality &amp; Regulatory Compliance</small>
+    </a>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#industries">Industries</a>
-        <a href="#approach">Our Approach</a>
-        <a href="#contact">Contact</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#approach">Our Approach</a>
+      <a href="#contact">Contact</a>
     </nav>
+  </div>
 </header>
 
-<div class="hero">
-    <div class="hero-content">
-        <h1>Confidence in Every Market. Compliance at Every Step.</h1>
+<main>
 
-        <p>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Food safety • Quality • Regulatory affairs</div>
+
+      <h1>Confidence in Every Market. Compliance at Every Step.</h1>
+
+      <p>
         Practical and professional consultancy solutions for food regulatory affairs,
         quality assurance, food safety, certifications and international compliance.
-        </p>
+      </p>
 
-        <a class="button" href="#contact">Discuss Your Requirements</a>
+      <a class="btn" href="#contact">Discuss Your Requirements</a>
+      <a class="btn secondary" href="#services">Explore Our Services</a>
     </div>
-</div>
+  </div>
+</section>
 
-<section class="about" id="about">
-    <h2 class="section-title">About Us</h2>
+<section id="about">
+  <div class="container about-grid">
 
-    <div class="about-content">
-        <p>
+    <img class="photo"
+      src="https://images.unsplash.com/photo-1581093458791-9d42e3c7c5e8?auto=format&fit=crop&w=1100&q=85"
+      alt="Professional working with laboratory testing equipment"
+      loading="lazy">
+
+    <div class="about-copy">
+      <div class="eyebrow">About the consultancy</div>
+
+      <h2>Practical compliance. Stronger food businesses.</h2>
+
+      <p>
         Global Food Compliance Partners provides consultancy and professional
         assistance in food regulatory affairs, food safety, quality assurance,
         certification and international regulatory compliance.
-        </p>
+      </p>
 
-        <br>
-
-        <p>
+      <p>
         Led by a food industry professional with over 17 years of experience
         across food manufacturing, regulatory affairs, quality management,
         audits and compliance, we aim to help businesses establish effective
         and sustainable compliance systems.
-        </p>
+      </p>
 
-        <br>
-
-        <p>
+      <p>
         Our approach focuses on practical solutions, regulatory understanding,
         documentation, implementation and audit preparedness.
-        </p>
+      </p>
+
+      <div class="stats">
+        <div class="stat">
+          <strong>17+ Years</strong>
+          <span>Food industry experience</span>
+        </div>
+
+        <div class="stat">
+          <strong>Global Focus</strong>
+          <span>India and international markets</span>
+        </div>
+
+        <div class="stat">
+          <strong>Audit Readiness</strong>
+          <span>Systems, documentation and gap assessment</span>
+        </div>
+
+        <div class="stat">
+          <strong>Practical Support</strong>
+          <span>Business-focused solutions</span>
+        </div>
+      </div>
     </div>
+  </div>
 </section>
 
-<section class="services" id="services">
-    <h2 class="section-title">Our Consultancy Services</h2>
+<section class="soft" id="services">
+  <div class="container">
 
-    <div class="grid">
+    <div class="section-head">
+      <div class="eyebrow">What we do</div>
+      <h2>Our Consultancy Services</h2>
+      <p>Support from regulatory assessment and documentation through implementation and audit preparedness.</p>
+    </div>
 
-        <div class="card">
-            <h3>1. Food Regulatory Affairs</h3>
-            <ul>
-                <li>FSSAI licensing and registration assistance</li>
-                <li>Non-Specified Food application documentation</li>
-                <li>Ingredient and food additive regulatory assessment</li>
-                <li>Regulatory compliance review</li>
-                <li>Product approval and documentation support</li>
-            </ul>
+    <div class="cards">
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Laboratory testing" loading="lazy">
+        <div class="card-body">
+          <h3>1. Food Regulatory Affairs</h3>
+          <ul>
+            <li>FSSAI licensing and registration assistance</li>
+            <li>Non-Specified Food (NSF) application documentation</li>
+            <li>Ingredient and food additive regulatory assessment</li>
+            <li>Regulatory compliance review</li>
+            <li>Product approval and documentation support</li>
+          </ul>
         </div>
+      </article>
 
-        <div class="card">
-            <h3>2. Labelling & Packaging Compliance</h3>
-            <ul>
-                <li>Food label review and verification</li>
-                <li>Ingredient and nutrition declarations</li>
-                <li>Food claims and allergen declarations</li>
-                <li>FSSAI labelling compliance</li>
-                <li>Legal Metrology compliance assistance</li>
-            </ul>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1588964895597-c86c02d9a6b4?auto=format&fit=crop&w=900&q=80" alt="Food packaging and product information" loading="lazy">
+        <div class="card-body">
+          <h3>2. Labelling &amp; Packaging Compliance</h3>
+          <ul>
+            <li>Food label review and verification</li>
+            <li>Ingredient and nutrition declarations</li>
+            <li>Food claims and allergen declarations</li>
+            <li>FSSAI labelling compliance</li>
+            <li>Legal Metrology compliance assistance</li>
+          </ul>
         </div>
+      </article>
 
-        <div class="card">
-            <h3>3. Food Safety & Quality</h3>
-            <ul>
-                <li>HACCP and FSMS implementation</li>
-                <li>GMP and GHP documentation</li>
-                <li>SOP preparation and implementation</li>
-                <li>Traceability and product recall systems</li>
-                <li>Root Cause Analysis and CAPA</li>
-            </ul>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="Fresh food and produce" loading="lazy">
+        <div class="card-body">
+          <h3>3. Food Safety &amp; Quality</h3>
+          <ul>
+            <li>HACCP and FSMS implementation</li>
+            <li>GMP and GHP documentation</li>
+            <li>SOP preparation and implementation</li>
+            <li>Traceability and product recall systems</li>
+            <li>Root Cause Analysis and CAPA</li>
+          </ul>
         </div>
+      </article>
 
-        <div class="card">
-            <h3>4. Certification & Audits</h3>
-            <ul>
-                <li>BRCGS compliance assistance</li>
-                <li>FSSC 22000 and ISO 22000</li>
-                <li>Internal and supplier audits</li>
-                <li>Gap assessment</li>
-                <li>Audit preparation and corrective actions</li>
-            </ul>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80" alt="Technical audit and inspection" loading="lazy">
+        <div class="card-body">
+          <h3>4. Certification &amp; Audits</h3>
+          <ul>
+            <li>BRCGS compliance assistance</li>
+            <li>FSSC 22000 and ISO 22000</li>
+            <li>Internal and supplier audits</li>
+            <li>Gap assessment</li>
+            <li>Audit preparation and corrective actions</li>
+          </ul>
         </div>
+      </article>
 
-        <div class="card">
-            <h3>5. International Regulatory Compliance</h3>
-            <ul>
-                <li>US FDA regulatory compliance</li>
-                <li>FSMA and 21 CFR Part 117</li>
-                <li>FSVP documentation assistance</li>
-                <li>European regulatory requirements</li>
-                <li>GCC and UAE compliance assistance</li>
-                <li>Dubai Municipality documentation support</li>
-            </ul>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=80" alt="International shipping and trade" loading="lazy">
+        <div class="card-body">
+          <h3>5. International Regulatory Compliance</h3>
+          <ul>
+            <li>US FDA regulatory compliance support</li>
+            <li>FSMA and 21 CFR Part 117</li>
+            <li>FSVP documentation assistance</li>
+            <li>European regulatory requirements</li>
+            <li>GCC, UAE and Dubai Municipality documentation support</li>
+          </ul>
         </div>
+      </article>
 
-        <div class="card">
-            <h3>6. Export Documentation</h3>
-            <ul>
-                <li>Export product specifications</li>
-                <li>Country-specific compliance assessment</li>
-                <li>GACC registration documentation assistance</li>
-                <li>APEDA-related compliance assistance</li>
-                <li>Export labelling review</li>
-            </ul>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1601598851547-4302969d0614?auto=format&fit=crop&w=900&q=80" alt="Export cargo and logistics" loading="lazy">
+        <div class="card-body">
+          <h3>6. Export Documentation</h3>
+          <ul>
+            <li>Export product specifications</li>
+            <li>Country-specific compliance assessment</li>
+            <li>GACC registration documentation assistance</li>
+            <li>APEDA-related compliance assistance</li>
+            <li>Export labelling review</li>
+          </ul>
         </div>
+      </article>
 
-        <div class="card">
-            <h3>7. Hygiene & Pre-Audit Readiness</h3>
-            <ul>
-                <li>Plant hygiene documentation</li>
-                <li>Sanitation and cleaning programmes</li>
-                <li>Pest control documentation</li>
-                <li>Water quality monitoring records</li>
-                <li>Employee hygiene programmes</li>
-                <li>Pre-audit inspection and gap assessment</li>
-            </ul>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80" alt="Cleaning and sanitation" loading="lazy">
+        <div class="card-body">
+          <h3>7. Hygiene &amp; Pre-Audit Readiness</h3>
+          <ul>
+            <li>Plant hygiene documentation</li>
+            <li>Sanitation and cleaning programmes</li>
+            <li>Pest control documentation</li>
+            <li>Water quality monitoring records</li>
+            <li>Employee hygiene programmes</li>
+            <li>Pre-audit inspection and gap assessment</li>
+          </ul>
         </div>
+      </article>
 
     </div>
+  </div>
 </section>
 
-<section class="industries" id="industries">
-    <h2 class="section-title">Industries We Serve</h2>
+<section id="industries">
+  <div class="container">
 
-    <div class="grid">
+    <div class="section-head">
+      <div class="eyebrow">Who we support</div>
+      <h2>Industries We Serve</h2>
+      <p>Compliance support for established manufacturers, exporters and growing food businesses.</p>
+    </div>
 
-        <div class="card">
-            <h3>Food Manufacturing</h3>
-            <p>Processed foods, snacks, bakery, confectionery and packaged foods.</p>
+    <div class="industry-grid">
+
+      <div class="industry" style="background-image:url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80')">
+        <div>
+          <h3>Food Manufacturing</h3>
+          <p>Processed foods, snacks, bakery, confectionery and packaged foods.</p>
         </div>
+      </div>
 
-        <div class="card">
-            <h3>Beverages</h3>
-            <p>Tea, coffee, packaged drinking water and beverage manufacturers.</p>
+      <div class="industry" style="background-image:url('https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=80')">
+        <div>
+          <h3>Beverages</h3>
+          <p>Tea, coffee, packaged drinking water and beverage manufacturers.</p>
         </div>
+      </div>
 
-        <div class="card">
-            <h3>Ingredients</h3>
-            <p>Food ingredients, colours, extracts and speciality ingredients.</p>
+      <div class="industry" style="background-image:url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=80')">
+        <div>
+          <h3>Ingredients</h3>
+          <p>Food ingredients, colours, extracts and speciality ingredients.</p>
         </div>
+      </div>
 
-        <div class="card">
-            <h3>Agro & Seafood</h3>
-            <p>Fruits and vegetables, spices, seafood and agricultural products.</p>
+      <div class="industry" style="background-image:url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80')">
+        <div>
+          <h3>Agro &amp; Seafood</h3>
+          <p>Fruits and vegetables, spices, seafood and agricultural products.</p>
         </div>
+      </div>
 
-        <div class="card">
-            <h3>Importers & Exporters</h3>
-            <p>Regulatory documentation and international market compliance.</p>
+      <div class="industry" style="background-image:url('https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=80')">
+        <div>
+          <h3>Importers &amp; Exporters</h3>
+          <p>Regulatory documentation and international market compliance.</p>
         </div>
+      </div>
 
-        <div class="card">
-            <h3>Emerging Businesses</h3>
-            <p>Start-ups, SMEs and growing food businesses.</p>
+      <div class="industry" style="background-image:url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80')">
+        <div>
+          <h3>Emerging Businesses</h3>
+          <p>Start-ups, SMEs and growing food businesses.</p>
         </div>
+      </div>
 
     </div>
+  </div>
 </section>
 
 <section class="why">
-    <h2 class="section-title">Why Work With Us?</h2>
+  <div class="container">
 
-    <p>
-    Over 17 years of food industry experience | Practical regulatory understanding |
-    International compliance exposure | Audit and certification expertise |
-    Business-focused solutions | Documentation and implementation support.
-    </p>
-</section>
-
-<section id="approach">
-    <h2 class="section-title">Our Approach</h2>
-
-    <div class="grid">
-
-        <div class="approach-card">
-            <div class="number">01</div>
-            <h3>Understand</h3>
-            <p>Understand your business, products and regulatory requirements.</p>
-        </div>
-
-        <div class="approach-card">
-            <div class="number">02</div>
-            <h3>Assess</h3>
-            <p>Identify compliance gaps and potential regulatory risks.</p>
-        </div>
-
-        <div class="approach-card">
-            <div class="number">03</div>
-            <h3>Develop</h3>
-            <p>Prepare appropriate documentation and compliance systems.</p>
-        </div>
-
-        <div class="approach-card">
-            <div class="number">04</div>
-            <h3>Implement</h3>
-            <p>Support implementation, training and audit readiness.</p>
-        </div>
-
+    <div class="section-head">
+      <div class="eyebrow">Our commitment</div>
+      <h2>Why Work With Us?</h2>
+      <p>Clear advice, practical documentation and support focused on helping businesses build and maintain compliance.</p>
     </div>
+
+    <div class="why-grid">
+      <div class="why-item">
+        <strong>17+ Years of Experience</strong>
+        Food industry exposure across manufacturing, quality and regulatory affairs.
+      </div>
+
+      <div class="why-item">
+        <strong>Practical Regulatory Understanding</strong>
+        Compliance support connected to day-to-day business operations.
+      </div>
+
+      <div class="why-item">
+        <strong>International Compliance Exposure</strong>
+        Support for selected US, EU, GCC and other export-market requirements.
+      </div>
+
+      <div class="why-item">
+        <strong>Audit &amp; Certification Expertise</strong>
+        Gap assessments, documentation and audit preparedness.
+      </div>
+
+      <div class="why-item">
+        <strong>Business-Focused Solutions</strong>
+        Recommendations shaped around product and operational needs.
+      </div>
+
+      <div class="why-item">
+        <strong>Documentation &amp; Implementation</strong>
+        Structured support from planning through implementation.
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="contact" id="contact">
-    <h2 class="section-title">Let's Work Together</h2>
+<section class="soft" id="approach">
+  <div class="container">
 
-    <p>Looking for food regulatory, quality or food safety assistance?</p>
+    <div class="section-head">
+      <div class="eyebrow">How we work</div>
+      <h2>Our Approach</h2>
+      <p>A structured process designed to make compliance work practical and manageable.</p>
+    </div>
 
-    <div class="contact-details">
-        <p><strong>Email:</strong>
+    <div class="steps">
+      <div class="step">
+        <b>01</b>
+        <h3>Understand</h3>
+        <p>Understand your business, products and regulatory requirements.</p>
+      </div>
+
+      <div class="step">
+        <b>02</b>
+        <h3>Assess</h3>
+        <p>Identify compliance gaps and potential regulatory risks.</p>
+      </div>
+
+      <div class="step">
+        <b>03</b>
+        <h3>Develop</h3>
+        <p>Prepare appropriate documentation and compliance systems.</p>
+      </div>
+
+      <div class="step">
+        <b>04</b>
+        <h3>Implement</h3>
+        <p>Support implementation, training and audit readiness.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container contact-wrap">
+
+    <div class="contact-panel">
+      <div class="eyebrow">Start a conversation</div>
+      <h2>Let's Work Together</h2>
+
+      <p>
+        Looking for food regulatory, quality or food safety assistance?
+        Contact us to discuss your requirements.
+      </p>
+
+      <p>
+        <strong>Email:</strong><br>
         <a href="mailto:sandeepkumarashoksharma@gmail.com">
-        sandeepkumarashoksharma@gmail.com</a></p>
+          sandeepkumarashoksharma@gmail.com
+        </a>
+      </p>
 
-        <p><strong>Phone / WhatsApp:</strong>
-        +91 98219 30659</p>
+      <p>
+        <strong>Phone / WhatsApp:</strong><br>
+        <a href="tel:+919821930659">+91 98219 30659</a>
+      </p>
 
-        <p><strong>Location:</strong>
-        India | Supporting businesses internationally</p>
+      <p>
+        <strong>Location:</strong><br>
+        India | Supporting businesses internationally
+      </p>
+
+      <a class="btn"
+        href="https://wa.me/919821930659?text=Hello%2C%20I%20would%20like%20to%20discuss%20food%20regulatory%20or%20food%20safety%20consultancy."
+        target="_blank" rel="noopener">
+        Send a WhatsApp Enquiry
+      </a>
     </div>
 
-    <p>Contact us to discuss your regulatory and food safety requirements.</p>
+    <img class="contact-photo"
+      src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1100&q=85"
+      alt="Business professionals discussing a project"
+      loading="lazy">
 
-    <br>
-
-    <a class="button"
-       href="https://wa.me/919821930659"
-       target="_blank">
-       Send Us a WhatsApp Enquiry
-    </a>
+  </div>
 </section>
+
+</main>
 
 <footer>
-    <p>© 2026 Global Food Compliance Partners. All Rights Reserved.</p>
-    <p>Your Partner in Food Safety, Quality & Regulatory Compliance.</p>
+  <p>© 2026 Global Food Compliance Partners. All Rights Reserved.</p>
+  <p>Your Partner in Food Safety, Quality &amp; Regulatory Compliance.</p>
+  <p>Independent consultancy support. Regulatory approvals remain subject to the relevant authorities.</p>
 </footer>
 
-<a class="whatsapp"
-   href="https://wa.me/919821930659"
-   target="_blank">
-   WhatsApp Us
+<a class="float-wa"
+  href="https://wa.me/919821930659"
+  target="_blank"
+  rel="noopener"
+  aria-label="Contact us on WhatsApp">
+  WhatsApp Us
 </a>
 
 </body>

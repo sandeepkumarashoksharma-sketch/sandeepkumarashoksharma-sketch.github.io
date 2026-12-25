@@ -1,968 +1,1698 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>FSSAI & Food Safety Consultant in India | Global Food Compliance Partners</title>
+<title>Global Food Compliance Partners | FSSAI, Food Safety & Organic Certification Consultant India</title>
 
-<meta name="description" content="Global Food Compliance Partners provides FSSAI compliance, food labelling, nutritional assessment, HACCP, GMP, GHP, US FDA, FSMA, export compliance, ISO 14001, ISO 45001 and SMETA audit readiness support.">
+<meta name="description" content="Global Food Compliance Partners provides FSSAI, food regulatory, HACCP, GMP, GHP, US FDA, FSMA, nutritional assessment, organic certification support under NPOP and PGS-India, EHS, ISO 45001, Halal, Kosher, Vegan and international compliance consultancy.">
 
-<meta name="google-site-verification" content="9ijzFgl5C0YkQ3pqbEHGYqId3H3d-KRX6tUjHb3OiUv4">
-
-<meta name="keywords" content="FSSAI consultant India, Food Regulatory Consultant, Food Safety Consultant, HACCP, GMP, GHP, ISO 22000, BRCGS, US FDA, FSMA, ISO 14001, ISO 45001, EHS Risk Assessment, SMETA Audit Readiness">
+<meta name="keywords" content="FSSAI Consultant India, Food Safety Consultant, Food Regulatory Affairs, HACCP, GMP, GHP, BRCGS, FSSC 22000, US FDA, FSMA, Nutritional Value Assessment, EHS, ISO 45001, SMETA, Halal, Kosher, Vegan, Organic Certification, NPOP, PGS India">
 
 <meta name="author" content="Global Food Compliance Partners">
+
+<meta name="google-site-verification" content="9ijzFgl5C0YkQ3pqbEHGYqId3H3d-KRX6tUjHb3OiUv4">
 
 <link rel="canonical" href="https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/">
 
 <meta property="og:title" content="Global Food Compliance Partners">
 <meta property="og:description" content="Your Partner in Food Safety, Quality & Regulatory Compliance.">
-<meta property="og:url" content="https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/">
+
+<meta name="theme-color" content="#103c2e">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"ProfessionalService",
+ "name":"Global Food Compliance Partners",
+ "url":"https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/",
+ "email":"foodregulatory.compliance@gmail.com",
+ "telephone":"+919821930659",
+ "description":"Independent food safety, quality, regulatory compliance, organic certification readiness and EHS consultancy.",
+ "areaServed":["India","International"],
+ "knowsAbout":[
+  "FSSAI Regulatory Compliance",
+  "Food Safety Management Systems",
+  "HACCP",
+  "GMP",
+  "GHP",
+  "Food Labelling",
+  "US FDA",
+  "FSMA",
+  "FSVP",
+  "BRCGS",
+  "FSSC 22000",
+  "Nutritional Value Assessment",
+  "Halal",
+  "Kosher",
+  "Vegan",
+  "Organic Certification",
+  "NPOP",
+  "PGS-India",
+  "Organic Food Processing and Labelling",
+  "Environment Health and Safety",
+  "ISO 45001",
+  "ISO 14001",
+  "SMETA"
+ ]
+}
+</script>
 
 <style>
-
 :root {
---green:#0c4b3b;
---dark:#082f27;
---gold:#f2bd42;
---light:#f4f8f6;
---text:#263238;
---white:#ffffff;
+ --green:#103c2e;
+ --green2:#1d5a43;
+ --gold:#d4ad63;
+ --cream:#f7f6f0;
+ --white:#ffffff;
+ --dark:#1e2b25;
+ --grey:#68766e;
 }
 
 * {
-margin:0;
-padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth;
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
 }
 
 body {
-font-family:Arial,Helvetica,sans-serif;
-color:var(--text);
-background:#f8faf9;
-line-height:1.7;
-overflow-x:hidden;
+ font-family:'DM Sans',sans-serif;
+ color:var(--dark);
+ overflow-x:hidden;
+ line-height:1.7;
+}
+
+h1,h2,h3 {
+ font-family:'Playfair Display',serif;
+ line-height:1.25;
 }
 
 a {
-text-decoration:none;
+ text-decoration:none;
+ color:inherit;
 }
+
+.container {
+ width:90%;
+ max-width:1200px;
+ margin:auto;
+}
+
+section {
+ padding:90px 0;
+}
+
+.gold {
+ color:var(--gold);
+}
+
+/* LOADING INTRO */
+
+.intro {
+ position:fixed;
+ inset:0;
+ background:var(--green);
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ flex-direction:column;
+ z-index:9999;
+ animation:hideIntro 1s ease 2s forwards;
+}
+
+.intro h1 {
+ color:var(--gold);
+ font-size:35px;
+ text-align:center;
+}
+
+.intro p {
+ color:white;
+ letter-spacing:4px;
+ font-size:12px;
+ margin-top:10px;
+}
+
+@keyframes hideIntro {
+ to {
+  opacity:0;
+  visibility:hidden;
+ }
+}
+
+/* NAVIGATION */
 
 header {
-background:var(--dark);
-color:white;
-padding:22px 7%;
-display:flex;
-align-items:center;
-justify-content:space-between;
-flex-wrap:wrap;
-}
-
-.logo h1 {
-font-size:25px;
-letter-spacing:1px;
-}
-
-.logo p {
-font-size:12px;
-color:var(--gold);
-letter-spacing:2px;
+ position:sticky;
+ top:0;
+ z-index:1000;
+ background:rgba(16,60,46,.97);
+ backdrop-filter:blur(12px);
+ box-shadow:0 4px 20px rgba(0,0,0,.12);
 }
 
 nav {
-display:flex;
-gap:22px;
-flex-wrap:wrap;
+ min-height:78px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:20px;
 }
 
-nav a {
-color:white;
-font-weight:600;
-font-size:14px;
-transition:.3s;
+.logo {
+ color:var(--gold);
+ font-family:'Playfair Display',serif;
+ font-size:23px;
+ font-weight:800;
+ line-height:1.2;
 }
 
-nav a:hover {
-color:var(--gold);
+.logo span {
+ display:block;
+ color:white;
+ font-family:'DM Sans',sans-serif;
+ font-size:9px;
+ letter-spacing:2px;
 }
+
+.nav-links {
+ display:flex;
+ gap:18px;
+ list-style:none;
+ align-items:center;
+ font-size:13px;
+ color:white;
+}
+
+.nav-links a {
+ transition:.3s;
+}
+
+.nav-links a:hover {
+ color:var(--gold);
+}
+
+.nav-button {
+ background:var(--gold);
+ color:var(--green)!important;
+ padding:10px 18px;
+ border-radius:30px;
+ font-weight:800;
+}
+
+/* HERO */
 
 .hero {
-min-height:570px;
-background:
-linear-gradient(rgba(5,43,34,.82),rgba(5,43,34,.72)),
-url("https://images.unsplash.com/photo-1581092335397-9fa52537be53?auto=format&fit=crop&w=1920&q=85");
-background-size:cover;
-background-position:center;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:80px 8%;
-color:white;
+ min-height:690px;
+ display:flex;
+ align-items:center;
+ position:relative;
+ overflow:hidden;
+ background:
+ linear-gradient(110deg,rgba(5,35,25,.93),rgba(16,60,46,.68)),
+ url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=2000&q=85');
+ background-size:cover;
+ background-position:center;
+ color:white;
+}
+
+.hero::before,
+.hero::after {
+ content:"";
+ position:absolute;
+ width:450px;
+ height:450px;
+ border:1px solid rgba(212,173,99,.25);
+ border-radius:50%;
+ animation:orbit 18s linear infinite;
+}
+
+.hero::before {
+ right:-100px;
+ top:-100px;
+}
+
+.hero::after {
+ right:100px;
+ bottom:-300px;
+ animation-direction:reverse;
+}
+
+@keyframes orbit {
+ from {transform:rotate(0deg) scale(1);}
+ to {transform:rotate(360deg) scale(1.2);}
 }
 
 .hero-content {
-max-width:950px;
-animation:fadeUp 1.5s ease;
+ position:relative;
+ z-index:2;
+ max-width:800px;
+ padding:100px 0;
+ animation:heroEnter 1.4s ease both;
 }
 
-.hero h2 {
-font-size:48px;
-line-height:1.2;
-margin-bottom:22px;
+@keyframes heroEnter {
+ from {
+  opacity:0;
+  transform:translateY(45px);
+ }
+ to {
+  opacity:1;
+  transform:translateY(0);
+ }
+}
+
+.eyebrow {
+ color:var(--gold);
+ letter-spacing:3px;
+ text-transform:uppercase;
+ font-size:12px;
+ font-weight:800;
+ margin-bottom:18px;
+}
+
+.hero h1 {
+ font-size:clamp(40px,6vw,72px);
+ margin-bottom:25px;
+}
+
+.hero h1 span {
+ color:var(--gold);
 }
 
 .hero p {
-font-size:19px;
-margin-bottom:25px;
-}
-
-.hero span {
-color:var(--gold);
+ font-size:18px;
+ color:#e5eee7;
+ max-width:680px;
+ margin-bottom:32px;
 }
 
 .button {
-display:inline-block;
-padding:13px 28px;
-border-radius:30px;
-background:var(--gold);
-color:var(--dark);
-font-weight:bold;
-margin:8px;
-transition:.3s;
+ display:inline-block;
+ padding:14px 27px;
+ background:var(--gold);
+ color:var(--green);
+ border-radius:30px;
+ font-weight:800;
+ margin:5px 8px 5px 0;
+ transition:.35s;
 }
 
 .button:hover {
-transform:translateY(-4px);
-box-shadow:0 8px 20px rgba(0,0,0,.2);
+ background:white;
+ transform:translateY(-5px);
+ box-shadow:0 10px 25px rgba(0,0,0,.2);
 }
 
 .button-outline {
-background:transparent;
-border:2px solid white;
-color:white;
+ background:transparent;
+ border:1px solid white;
+ color:white;
 }
+
+/* MOVING TEXT */
 
 .marquee {
-background:var(--green);
-color:white;
-overflow:hidden;
-white-space:nowrap;
-padding:13px 0;
+ overflow:hidden;
+ background:var(--gold);
+ color:var(--green);
+ padding:15px 0;
+ font-weight:800;
+ white-space:nowrap;
 }
 
-.marquee-track {
-display:inline-block;
-animation:marquee 28s linear infinite;
-}
-
-.marquee span {
-margin:0 30px;
-font-weight:bold;
-letter-spacing:1px;
-}
-
-section {
-padding:75px 8%;
-}
-
-.section-title {
-text-align:center;
-margin-bottom:42px;
-}
-
-.section-title h2 {
-font-size:34px;
-color:var(--green);
-margin-bottom:10px;
-}
-
-.section-title p {
-max-width:800px;
-margin:auto;
-color:#66736e;
-}
-
-.about {
-background:white;
-}
-
-.about-content {
-max-width:1050px;
-margin:auto;
-text-align:center;
-font-size:17px;
-}
-
-.stats {
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
-gap:20px;
-margin-top:35px;
-}
-
-.stat {
-background:var(--light);
-padding:25px;
-border-radius:12px;
-text-align:center;
-border-bottom:4px solid var(--gold);
-}
-
-.stat h3 {
-font-size:30px;
-color:var(--green);
-}
-
-.services {
-background:#f4f8f6;
-}
-
-.grid {
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:24px;
-}
-
-.card {
-background:white;
-border-radius:14px;
-padding:27px;
-box-shadow:0 5px 22px rgba(0,0,0,.06);
-transition:.35s;
-border-top:4px solid var(--green);
-}
-
-.card:hover {
-transform:translateY(-9px);
-box-shadow:0 14px 30px rgba(0,0,0,.12);
-}
-
-.card h3 {
-color:var(--green);
-font-size:19px;
-margin-bottom:15px;
-}
-
-.card ul {
-padding-left:19px;
-}
-
-.card li {
-margin-bottom:7px;
-font-size:14px;
-}
-
-.card p {
-font-size:14px;
-}
-
-.ehs {
-background:white;
-}
-
-.ehs .card {
-border-top-color:var(--gold);
-}
-
-.standard {
-display:inline-block;
-background:#e9f4ef;
-color:var(--green);
-padding:5px 10px;
-border-radius:6px;
-font-size:12px;
-font-weight:bold;
-margin:5px 0 12px;
-}
-
-.industries {
-background:#f4f8f6;
-}
-
-.industry-card {
-background:white;
-padding:25px;
-border-radius:12px;
-text-align:center;
-box-shadow:0 4px 15px rgba(0,0,0,.05);
-transition:.3s;
-}
-
-.industry-card:hover {
-transform:scale(1.04);
-}
-
-.industry-card h3 {
-color:var(--green);
-margin-bottom:8px;
-}
-
-.why {
-background:white;
-}
-
-.approach {
-background:#f4f8f6;
-}
-
-.step {
-background:white;
-padding:25px;
-border-radius:12px;
-text-align:center;
-box-shadow:0 4px 15px rgba(0,0,0,.05);
-}
-
-.step h3 {
-color:var(--green);
-margin-bottom:10px;
-}
-
-.step-number {
-font-size:32px;
-color:var(--gold);
-font-weight:bold;
-}
-
-.cta {
-background:linear-gradient(120deg,var(--green),var(--dark));
-color:white;
-text-align:center;
-}
-
-.cta h2 {
-font-size:34px;
-margin-bottom:15px;
-}
-
-.contact {
-background:#f4f8f6;
-text-align:center;
-}
-
-.contact-box {
-max-width:700px;
-margin:auto;
-background:white;
-padding:35px;
-border-radius:15px;
-box-shadow:0 5px 20px rgba(0,0,0,.07);
-}
-
-.contact-box p {
-margin:12px 0;
-}
-
-.contact-box a {
-color:var(--green);
-font-weight:bold;
-}
-
-footer {
-background:var(--dark);
-color:white;
-text-align:center;
-padding:28px 8%;
-font-size:14px;
-}
-
-footer p {
-margin:6px 0;
-}
-
-.whatsapp {
-position:fixed;
-bottom:22px;
-right:22px;
-background:#25D366;
-color:white;
-padding:14px 20px;
-border-radius:35px;
-font-weight:bold;
-box-shadow:0 5px 20px rgba(0,0,0,.2);
-z-index:1000;
-animation:pulse 2s infinite;
-}
-
-.reveal {
-opacity:0;
-transform:translateY(35px);
-transition:all .8s ease;
-}
-
-.reveal.active {
-opacity:1;
-transform:translateY(0);
-}
-
-@keyframes fadeUp {
-from {opacity:0;transform:translateY(35px);}
-to {opacity:1;transform:translateY(0);}
+.marquee-content {
+ display:inline-block;
+ animation:marquee 30s linear infinite;
 }
 
 @keyframes marquee {
-0% {transform:translateX(0);}
-100% {transform:translateX(-50%);}
+ from {transform:translateX(100%);}
+ to {transform:translateX(-100%);}
 }
 
-@keyframes pulse {
-0% {box-shadow:0 0 0 0 rgba(37,211,102,.6);}
-70% {box-shadow:0 0 0 14px rgba(37,211,102,0);}
-100% {box-shadow:0 0 0 0 rgba(37,211,102,0);}
-}
+/* SECTION HEADINGS */
 
-@media(max-width:768px) {
-
-header {
-justify-content:center;
-text-align:center;
-gap:15px;
-}
-
-nav {
-justify-content:center;
-gap:12px;
-}
-
-.hero h2 {
-font-size:34px;
-}
-
-.hero p {
-font-size:16px;
-}
-
-section {
-padding:55px 6%;
+.section-title {
+ max-width:760px;
+ text-align:center;
+ margin:0 auto 50px;
 }
 
 .section-title h2 {
-font-size:28px;
+ color:var(--green);
+ font-size:clamp(30px,4vw,44px);
+ margin-bottom:15px;
 }
 
+.section-title p {
+ color:var(--grey);
 }
+
+.light-section {
+ background:var(--cream);
+}
+
+/* ANIMATIONS ON SCROLL */
+
+.reveal {
+ opacity:0;
+ transform:translateY(40px);
+ transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.visible {
+ opacity:1;
+ transform:translateY(0);
+}
+
+/* ABOUT */
+
+.about-grid {
+ display:grid;
+ grid-template-columns:1.1fr .9fr;
+ gap:50px;
+ align-items:center;
+}
+
+.about-text h2 {
+ color:var(--green);
+ font-size:40px;
+ margin-bottom:20px;
+}
+
+.about-text p {
+ color:var(--grey);
+ margin-bottom:16px;
+}
+
+.about-box {
+ background:linear-gradient(135deg,var(--green),var(--green2));
+ color:white;
+ padding:38px;
+ border-radius:15px;
+ box-shadow:0 15px 40px rgba(16,60,46,.18);
+ transition:.4s;
+}
+
+.about-box:hover {
+ transform:translateY(-8px);
+}
+
+.about-box h3 {
+ color:var(--gold);
+ font-size:25px;
+ margin-bottom:20px;
+}
+
+.about-box ul {
+ list-style:none;
+}
+
+.about-box li {
+ margin:12px 0;
+}
+
+.about-box li::before {
+ content:"✓ ";
+ color:var(--gold);
+ font-weight:900;
+}
+
+/* STATS */
+
+.stats {
+ background:var(--green);
+ color:white;
+ padding:55px 0;
+}
+
+.stats-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ text-align:center;
+ gap:25px;
+}
+
+.stat h3 {
+ color:var(--gold);
+ font-size:44px;
+}
+
+.stat p {
+ font-size:14px;
+}
+
+/* SERVICE CARDS */
+
+.services-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:25px;
+}
+
+.service-card {
+ padding:32px;
+ background:white;
+ border-radius:14px;
+ border:1px solid #e8eee8;
+ box-shadow:0 5px 20px rgba(0,0,0,.04);
+ transition:all .4s ease;
+ position:relative;
+ overflow:hidden;
+}
+
+.service-card::before {
+ content:"";
+ position:absolute;
+ top:0;
+ left:0;
+ width:100%;
+ height:4px;
+ background:var(--gold);
+ transform:scaleX(0);
+ transform-origin:left;
+ transition:.4s;
+}
+
+.service-card:hover::before {
+ transform:scaleX(1);
+}
+
+.service-card:hover {
+ transform:translateY(-12px);
+ box-shadow:0 18px 40px rgba(16,60,46,.13);
+}
+
+.service-icon {
+ font-size:38px;
+ margin-bottom:18px;
+ display:inline-block;
+ transition:.4s;
+}
+
+.service-card:hover .service-icon {
+ transform:scale(1.2) rotate(8deg);
+}
+
+.service-card h3 {
+ color:var(--green);
+ font-size:22px;
+ margin-bottom:13px;
+}
+
+.service-card p,
+.service-card li {
+ color:var(--grey);
+ font-size:14px;
+}
+
+.service-card ul {
+ padding-left:19px;
+ margin-top:12px;
+}
+
+.service-card li {
+ margin-bottom:7px;
+}
+
+/* NUTRITION */
+
+.nutrition-section {
+ background:#eaf1eb;
+}
+
+.nutrition-grid {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:45px;
+ align-items:center;
+}
+
+.nutrition-grid h2 {
+ color:var(--green);
+ font-size:39px;
+ margin-bottom:20px;
+}
+
+.nutrition-grid p {
+ color:var(--grey);
+ margin-bottom:15px;
+}
+
+.nutrition-list {
+ background:white;
+ padding:35px;
+ border-radius:15px;
+ box-shadow:0 12px 35px rgba(0,0,0,.06);
+}
+
+.nutrition-list h3 {
+ color:var(--green);
+ font-size:24px;
+ margin-bottom:15px;
+}
+
+.nutrition-list ul {
+ padding-left:20px;
+ color:var(--grey);
+}
+
+.nutrition-list li {
+ margin-bottom:9px;
+}
+
+/* CERTIFICATIONS */
+
+.cert-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:25px;
+}
+
+.cert-card {
+ text-align:center;
+ padding:38px 25px;
+ background:var(--cream);
+ border-radius:15px;
+ transition:.4s;
+}
+
+.cert-card:hover {
+ transform:translateY(-10px);
+ background:#edf3ed;
+ box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.cert-card h3 {
+ color:var(--green);
+ font-size:23px;
+ margin-bottom:12px;
+}
+
+.cert-card p {
+ color:var(--grey);
+ font-size:14px;
+ margin-bottom:10px;
+}
+
+/* EHS */
+
+.ehs-section {
+ background:linear-gradient(135deg,#09291f,#164e3a);
+ color:white;
+ position:relative;
+ overflow:hidden;
+}
+
+.ehs-section .section-title h2 {
+ color:white;
+}
+
+.ehs-section .section-title p {
+ color:#dce8df;
+}
+
+.ehs-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:25px;
+}
+
+.ehs-card {
+ background:rgba(255,255,255,.08);
+ border:1px solid rgba(255,255,255,.17);
+ padding:30px;
+ border-radius:14px;
+ transition:.4s;
+}
+
+.ehs-card:hover {
+ background:rgba(255,255,255,.15);
+ transform:translateY(-10px);
+ border-color:var(--gold);
+}
+
+.ehs-card h3 {
+ color:var(--gold);
+ font-size:22px;
+ margin-bottom:13px;
+}
+
+.ehs-card p {
+ color:#e2ebe4;
+ font-size:14px;
+}
+
+/* INDUSTRIES */
+
+.industries-grid {
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:20px;
+}
+
+.industry {
+ padding:28px 15px;
+ background:var(--cream);
+ text-align:center;
+ border-radius:12px;
+ color:var(--green);
+ font-weight:700;
+ transition:.4s;
+}
+
+.industry:hover {
+ transform:translateY(-8px);
+ background:var(--green);
+ color:white;
+}
+
+.industry span {
+ display:block;
+ font-size:35px;
+ margin-bottom:8px;
+}
+
+/* WHY US */
+
+.why-grid {
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:22px;
+}
+
+.why-card {
+ padding:27px;
+ background:white;
+ border-left:4px solid var(--gold);
+ box-shadow:0 5px 20px rgba(0,0,0,.04);
+ transition:.3s;
+}
+
+.why-card:hover {
+ transform:translateX(8px);
+}
+
+.why-card h3 {
+ color:var(--green);
+ margin-bottom:8px;
+}
+
+.why-card p {
+ color:var(--grey);
+ font-size:14px;
+}
+
+/* APPROACH */
+
+.approach-grid {
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:20px;
+}
+
+.approach-card {
+ text-align:center;
+ padding:25px 15px;
+}
+
+.approach-number {
+ width:55px;
+ height:55px;
+ background:var(--gold);
+ color:var(--green);
+ border-radius:50%;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-size:22px;
+ font-weight:900;
+ margin:0 auto 18px;
+ transition:.4s;
+}
+
+.approach-card:hover .approach-number {
+ transform:rotate(360deg);
+}
+
+.approach-card h3 {
+ color:var(--green);
+ margin-bottom:10px;
+}
+
+.approach-card p {
+ color:var(--grey);
+ font-size:14px;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+ background:
+ linear-gradient(rgba(9,41,31,.92),rgba(9,41,31,.92)),
+ url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=85');
+ background-size:cover;
+ background-position:center;
+ text-align:center;
+ color:white;
+}
+
+.cta h2 {
+ color:var(--gold);
+ font-size:clamp(32px,4vw,46px);
+ margin-bottom:18px;
+}
+
+.cta p {
+ max-width:750px;
+ margin:0 auto 25px;
+ color:#e4eee6;
+}
+
+/* CONTACT */
+
+.contact-section {
+ background:var(--cream);
+}
+
+.contact-box {
+ background:var(--green);
+ color:white;
+ border-radius:18px;
+ padding:55px 30px;
+ text-align:center;
+ box-shadow:0 15px 40px rgba(0,0,0,.1);
+}
+
+.contact-box h2 {
+ color:var(--gold);
+ font-size:38px;
+ margin-bottom:15px;
+}
+
+.contact-box p {
+ color:#e4eee6;
+ margin-bottom:12px;
+}
+
+.contact-details {
+ margin:25px 0;
+ line-height:2.2;
+}
+
+.contact-details a {
+ color:var(--gold);
+}
+
+/* FOOTER */
+
+footer {
+ background:#071f17;
+ color:#dce5df;
+ padding:35px 0;
+ text-align:center;
+ font-size:13px;
+}
+
+footer strong {
+ color:var(--gold);
+}
+
+/* WHATSAPP */
+
+.whatsapp-float {
+ position:fixed;
+ bottom:25px;
+ right:25px;
+ width:62px;
+ height:62px;
+ background:#25D366;
+ color:white;
+ border-radius:50%;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-size:29px;
+ z-index:2000;
+ box-shadow:0 5px 20px rgba(0,0,0,.25);
+ animation:pulse 2s infinite;
+}
+
+@keyframes pulse {
+ 0% {box-shadow:0 0 0 0 rgba(37,211,102,.7);}
+ 70% {box-shadow:0 0 0 18px rgba(37,211,102,0);}
+ 100% {box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+ .nav-links {
+  gap:10px;
+  font-size:11px;
+ }
+
+ .services-grid,
+ .ehs-grid {
+  grid-template-columns:repeat(2,1fr);
+ }
+
+ .industries-grid {
+  grid-template-columns:repeat(2,1fr);
+ }
+}
+
+@media(max-width:700px) {
+ nav {
+  flex-direction:column;
+  padding:15px 0;
+ }
+
+ .nav-links {
+  flex-wrap:wrap;
+  justify-content:center;
+ }
+
+ .hero {
+  min-height:580px;
+ }
+
+ .hero-content {
+  padding:70px 0;
+ }
+
+ .about-grid,
+ .nutrition-grid,
+ .services-grid,
+ .cert-grid,
+ .ehs-grid,
+ .stats-grid,
+ .why-grid {
+  grid-template-columns:1fr;
+ }
+
+ .industries-grid {
+  grid-template-columns:repeat(2,1fr);
+ }
+
+ .approach-grid {
+  grid-template-columns:repeat(2,1fr);
+ }
+
+ section {
+  padding:65px 0;
+ }
+
+ .contact-box {
+  padding:40px 20px;
+ }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
 
 @media(prefers-reduced-motion:reduce) {
-*,*::before,*::after {
-animation-duration:.01ms!important;
-animation-iteration-count:1!important;
-scroll-behavior:auto!important;
-transition-duration:.01ms!important;
+ *,
+ *::before,
+ *::after {
+  animation-duration:.01ms!important;
+  animation-iteration-count:1!important;
+  scroll-behavior:auto!important;
+  transition-duration:.01ms!important;
+ }
 }
-.reveal {
-opacity:1;
-transform:none;
-}
-}
-
 </style>
 </head>
 
 <body>
 
-<header>
+<!-- INTRO ANIMATION -->
 
-<div class="logo">
-<h1>GLOBAL FOOD COMPLIANCE PARTNERS</h1>
-<p>REGULATORY • QUALITY • FOOD SAFETY</p>
+<div class="intro">
+ <h1>GFCP</h1>
+ <p>GLOBAL FOOD COMPLIANCE PARTNERS</p>
 </div>
 
-<nav>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#ehs">EHS</a>
-<a href="#industries">Industries</a>
-<a href="#approach">Our Approach</a>
-<a href="#contact">Contact</a>
-</nav>
+<!-- HEADER -->
 
+<header>
+ <div class="container">
+  <nav>
+
+   <a href="#home" class="logo">
+    GFCP
+    <span>GLOBAL FOOD COMPLIANCE PARTNERS</span>
+   </a>
+
+   <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#nutrition">Nutrition</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#ehs">EHS</a></li>
+    <li><a href="#industries">Industries</a></li>
+    <li><a href="#contact" class="nav-button">Contact</a></li>
+   </ul>
+
+  </nav>
+ </div>
 </header>
 
-<section class="hero">
+<!-- HERO -->
 
-<div class="hero-content">
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
 
-<h2>Confidence in Every Market.<br><span>Compliance at Every Step.</span></h2>
+   <div class="eyebrow">
+    Welcome to Global Food Compliance Partners
+   </div>
 
-<p>
-Your trusted partner in Food Safety, Quality Assurance,
-Regulatory Affairs, Environmental Compliance and
-Occupational Health & Safety.
-</p>
+   <h1>
+    Your Business.<br>
+    Our Expertise.<br>
+    <span>Global Compliance.</span>
+   </h1>
 
-<a href="#contact" class="button">Discuss Your Requirements</a>
+   <p>
+    Empowering food businesses through regulatory excellence,
+    food safety, quality management and international compliance.
+    We turn complex compliance requirements into practical business solutions.
+   </p>
 
-<a href="#services" class="button button-outline">Explore Our Services</a>
+   <a href="#services" class="button">Explore Our Services →</a>
+   <a href="#contact" class="button button-outline">Let's Connect</a>
 
-</div>
-
+  </div>
+ </div>
 </section>
+
+<!-- MOVING TEXT -->
 
 <div class="marquee">
-<div class="marquee-track">
-<span>FOOD SAFETY</span>
-<span>FSSAI</span>
-<span>REGULATORY AFFAIRS</span>
-<span>QUALITY ASSURANCE</span>
-<span>HACCP</span>
-<span>US FDA</span>
-<span>FSMA</span>
-<span>ISO 14001</span>
-<span>ISO 45001</span>
-<span>SMETA</span>
-<span>GLOBAL COMPLIANCE</span>
-<span>FOOD SAFETY</span>
-<span>FSSAI</span>
-<span>REGULATORY AFFAIRS</span>
-<span>QUALITY ASSURANCE</span>
-<span>HACCP</span>
-<span>US FDA</span>
-<span>FSMA</span>
-<span>ISO 14001</span>
-<span>ISO 45001</span>
-<span>SMETA</span>
-</div>
+ <div class="marquee-content">
+  FOOD SAFETY ✦ REGULATORY AFFAIRS ✦ QUALITY ASSURANCE ✦
+  GLOBAL COMPLIANCE ✦ HACCP ✦ FSSAI ✦ US FDA ✦ EHS ✦
+  ORGANIC CERTIFICATION ✦ INTERNATIONAL STANDARDS ✦
+ </div>
 </div>
 
-<section id="about" class="about reveal">
+<!-- ABOUT -->
 
-<div class="section-title">
-<h2>About the Consultancy</h2>
-<p>Practical Compliance. Stronger Food Businesses.</p>
-</div>
+<section id="about">
+ <div class="container about-grid">
 
-<div class="about-content">
+  <div class="about-text reveal">
 
-<p>
-Global Food Compliance Partners provides consultancy and professional assistance in food regulatory affairs, food safety, quality assurance, certification readiness and international regulatory compliance.
-</p>
+   <div class="eyebrow">Who We Are</div>
 
-<br>
+   <h2>Building Confidence Through Compliance & Excellence.</h2>
 
-<p>
-Led by a food industry professional with over 17 years of experience across food manufacturing, regulatory affairs, quality management, audits and compliance, we aim to help businesses establish effective and sustainable compliance systems.
-</p>
+   <p>
+    Global Food Compliance Partners (GFCP) is an independent
+    consultancy supporting food manufacturers, processors,
+    ingredient suppliers, importers, exporters and emerging businesses.
+   </p>
 
-<br>
+   <p>
+    With more than 17 years of professional experience across
+    diverse food industry sectors, we deliver practical solutions
+    in food regulatory affairs, quality assurance, food safety
+    management and international compliance.
+   </p>
 
-<p>
-Our approach focuses on practical solutions, regulatory understanding, documentation, implementation and audit preparedness.
-</p>
+   <p>
+    Our approach focuses on understanding business operations,
+    identifying compliance gaps and helping organisations
+    strengthen their systems for sustainable growth.
+   </p>
+
+  </div>
+
+  <div class="about-box reveal">
+
+   <h3>Our Professional Expertise</h3>
+
+   <ul>
+    <li>17+ Years of Food Industry Experience</li>
+    <li>M.Sc. Chemistry and Food Science</li>
+    <li>Certified Lead Auditor – BRCGS Issue 9</li>
+    <li>FSPCA PCQI Certified</li>
+    <li>FSSC 22000 V6.1 Internal Auditor</li>
+    <li>US FDA 21 CFR Part 117 Experience</li>
+    <li>Food Regulatory & Export Compliance</li>
+   </ul>
+
+  </div>
+
+ </div>
+</section>
+
+<!-- STATISTICS -->
 
 <div class="stats">
+ <div class="container stats-grid">
 
-<div class="stat">
-<h3>17+</h3>
-<p>Years of Experience</p>
+  <div class="stat">
+   <h3 class="counter" data-target="17" data-suffix="+">0</h3>
+   <p>Years of Industry Experience</p>
+  </div>
+
+  <div class="stat">
+   <h3>360°</h3>
+   <p>Quality & Compliance Approach</p>
+  </div>
+
+  <div class="stat">
+   <h3>Global</h3>
+   <p>Regulatory Compliance Focus</p>
+  </div>
+
+ </div>
 </div>
 
-<div class="stat">
-<h3>Global</h3>
-<p>Compliance Focus</p>
-</div>
+<!-- SERVICES -->
 
-<div class="stat">
-<h3>360°</h3>
-<p>Practical Support</p>
-</div>
+<section id="services" class="light-section">
 
-</div>
+ <div class="container">
 
-</div>
+  <div class="section-title reveal">
+   <div class="eyebrow">What We Do</div>
+   <h2>Our Consultancy Services</h2>
+   <p>
+    Comprehensive regulatory, food safety, quality and compliance
+    solutions designed to support businesses at every stage.
+   </p>
+  </div>
+
+  <div class="services-grid">
+
+   <div class="service-card reveal">
+    <div class="service-icon">📋</div>
+    <h3>Food Regulatory Affairs</h3>
+    <p>Regulatory guidance and documentation support.</p>
+    <ul>
+     <li>FSSAI licensing and modification assistance</li>
+     <li>Food category assessment</li>
+     <li>Food additives and colour compliance</li>
+     <li>Regulatory documentation</li>
+     <li>Export regulatory support</li>
+    </ul>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon">🏷️</div>
+    <h3>Food Labelling & Packaging</h3>
+    <p>Review of food labels and packaging declarations.</p>
+    <ul>
+     <li>FSSAI labelling compliance</li>
+     <li>Legal Metrology declarations</li>
+     <li>Ingredient and allergen declarations</li>
+     <li>Nutrition information review</li>
+     <li>Claims and artwork verification</li>
+    </ul>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon">🧪</div>
+    <h3>Nutritional Value Assessment</h3>
+    <p>Formulation-based nutritional assessment and review.</p>
+    <ul>
+     <li>Nutrition calculations</li>
+     <li>Energy value calculations</li>
+     <li>Proximate analysis review</li>
+     <li>Laboratory report interpretation</li>
+     <li>Nutrition claims assessment</li>
+    </ul>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon">🛡️</div>
+    <h3>Food Safety & Quality</h3>
+    <p>Development and improvement of food safety systems.</p>
+    <ul>
+     <li>HACCP implementation support</li>
+     <li>GMP and GHP documentation</li>
+     <li>FSMS manual preparation</li>
+     <li>SOPs and work instructions</li>
+     <li>Traceability and recall systems</li>
+    </ul>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon">🔍</div>
+    <h3>Certification & Audit Readiness</h3>
+    <p>Preparation and support for third-party audits.</p>
+    <ul>
+     <li>BRCGS audit readiness</li>
+     <li>FSSC 22000 support</li>
+     <li>ISO 22000 documentation</li>
+     <li>Internal audit support</li>
+     <li>RCA and CAPA implementation</li>
+    </ul>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon">🌍</div>
+    <h3>International Compliance</h3>
+    <p>Support for businesses entering international markets.</p>
+    <ul>
+     <li>US FDA and FSMA compliance</li>
+     <li>21 CFR Part 117 support</li>
+     <li>FSVP documentation</li>
+     <li>EU and GCC regulatory support</li>
+     <li>Dubai Municipality documentation</li>
+     <li>GACC export documentation</li>
+    </ul>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon">📦</div>
+    <h3>Export Documentation</h3>
+    <p>Regulatory and technical documentation assistance.</p>
+    <ul>
+     <li>Export documentation review</li>
+     <li>Product specifications</li>
+     <li>Technical declarations</li>
+     <li>Ingredient compliance assessment</li>
+     <li>Customer questionnaires</li>
+    </ul>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon">🏭</div>
+    <h3>Hygiene & Pre-Audit Readiness</h3>
+    <p>Practical support for manufacturing facilities.</p>
+    <ul>
+     <li>Plant hygiene assessment</li>
+     <li>GMP and GHP gap assessment</li>
+     <li>Employee hygiene training</li>
+     <li>Documentation verification</li>
+     <li>Corrective action follow-up</li>
+    </ul>
+   </div>
+
+   <div class="service-card reveal">
+    <div class="service-icon">🤝</div>
+    <h3>Compliance Advisory</h3>
+    <p>Ongoing technical and regulatory guidance.</p>
+    <ul>
+     <li>Regulatory advisory</li>
+     <li>Compliance gap assessment</li>
+     <li>Technical document review</li>
+     <li>Customer audit support</li>
+     <li>Continuous improvement</li>
+    </ul>
+   </div>
+
+  </div>
+ </div>
 </section>
 
-<section id="services" class="services reveal">
+<!-- NUTRITION -->
 
-<div class="section-title">
-<h2>Our Consultancy Services</h2>
-<p>Support from regulatory assessment and documentation through implementation and audit preparedness.</p>
-</div>
+<section id="nutrition" class="nutrition-section">
+ <div class="container nutrition-grid">
 
-<div class="grid">
+  <div class="reveal">
 
-<div class="card">
-<h3>1. Food Regulatory Affairs</h3>
-<ul>
-<li>FSSAI licensing and registration assistance</li>
-<li>Non-Specified Food (NSF) application documentation</li>
-<li>Ingredient and food additive regulatory assessment</li>
-<li>Regulatory compliance review</li>
-<li>Product approval and documentation support</li>
-</ul>
-</div>
+   <div class="eyebrow">Specialised Services</div>
 
-<div class="card">
-<h3>2. Labelling & Packaging Compliance</h3>
-<ul>
-<li>Food label review and verification</li>
-<li>Ingredient and nutrition declarations</li>
-<li>Food claims and allergen declarations</li>
-<li>FSSAI labelling compliance</li>
-<li>Legal Metrology compliance assistance</li>
-</ul>
-</div>
+   <h2>Nutritional Value Assessment & Validation</h2>
 
-<div class="card">
-<h3>3. Food Safety & Quality</h3>
-<ul>
-<li>HACCP and FSMS implementation</li>
-<li>GMP and GHP documentation</li>
-<li>SOP preparation and implementation</li>
-<li>Traceability and product recall systems</li>
-<li>Root Cause Analysis and CAPA</li>
-</ul>
-</div>
+   <p>
+    Accurate nutritional information is essential for food labelling,
+    regulatory compliance and informed consumer choices.
+   </p>
 
-<div class="card">
-<h3>4. Certification & Audits</h3>
-<ul>
-<li>BRCGS compliance assistance</li>
-<li>FSSC 22000 and ISO 22000</li>
-<li>Internal and supplier audits</li>
-<li>Gap assessment</li>
-<li>Audit preparation and corrective actions</li>
-</ul>
-</div>
+   <p>
+    We support food businesses in reviewing nutritional values
+    through formulation-based calculations, ingredient data
+    assessment and interpretation of laboratory reports.
+   </p>
 
-<div class="card">
-<h3>5. International Regulatory Compliance</h3>
-<ul>
-<li>US FDA regulatory compliance support</li>
-<li>FSMA and 21 CFR Part 117</li>
-<li>FSVP documentation assistance</li>
-<li>European regulatory requirements</li>
-<li>GCC, UAE and Dubai Municipality documentation support</li>
-</ul>
-</div>
+   <p>
+    Our objective is to help businesses prepare appropriate
+    nutrition information and assess applicable nutrition
+    and health claims.
+   </p>
 
-<div class="card">
-<h3>6. Export Documentation</h3>
-<ul>
-<li>Export product specifications</li>
-<li>Country-specific compliance assessment</li>
-<li>GACC registration documentation assistance</li>
-<li>APEDA-related compliance assistance</li>
-<li>Export labelling review</li>
-</ul>
-</div>
+   <a href="#contact" class="button">Enquire Now →</a>
 
-<div class="card">
-<h3>7. Hygiene & Pre-Audit Readiness</h3>
-<ul>
-<li>Plant hygiene documentation</li>
-<li>Sanitation and cleaning programmes</li>
-<li>Pest control documentation</li>
-<li>Water quality monitoring records</li>
-<li>Employee hygiene programmes</li>
-<li>Pre-audit inspection and gap assessment</li>
-</ul>
-</div>
+  </div>
 
-<div class="card">
-<h3>8. Nutritional Value Assessment</h3>
-<ul>
-<li>Nutritional value calculation and assessment</li>
-<li>Nutritional declaration review</li>
-<li>Nutrition label compliance</li>
-<li>Laboratory testing coordination, where required</li>
-<li>Nutrition-related regulatory documentation</li>
-</ul>
-</div>
+  <div class="nutrition-list reveal">
+   <h3>Our Scope Includes</h3>
+   <ul>
+    <li>Energy value calculations</li>
+    <li>Protein assessment</li>
+    <li>Carbohydrate and sugar assessment</li>
+    <li>Total and saturated fat assessment</li>
+    <li>Trans fat assessment</li>
+    <li>Dietary fibre assessment</li>
+    <li>Sodium assessment</li>
+    <li>Vitamin and mineral information review</li>
+    <li>Proximate analysis report review</li>
+    <li>Nutrition panel and claims review</li>
+    <li>Calculated versus tested value comparison</li>
+   </ul>
+  </div>
 
-<div class="card">
-<h3>9. Certification Readiness Support</h3>
-<ul>
-<li>Halal certification readiness</li>
-<li>Kosher certification readiness</li>
-<li>Vegan certification readiness</li>
-<li>Documentation and compliance gap assessment</li>
-<li>Certification body coordination</li>
-</ul>
-</div>
-
-</div>
+ </div>
 </section>
 
-<section id="ehs" class="ehs reveal">
+<!-- CERTIFICATIONS -->
 
-<div class="section-title">
-<h2>EHS – Environment, Health & Safety</h2>
-<p>Supporting safer workplaces, environmental responsibility and effective management systems.</p>
-</div>
+<section id="certifications">
+ <div class="container">
 
-<div class="grid">
+  <div class="section-title reveal">
+   <div class="eyebrow">Certification Support</div>
+   <h2>Ethical, Organic & Product Certification Support</h2>
+   <p>
+    Documentation, preparation and coordination support
+    for businesses pursuing relevant product and ethical certifications.
+   </p>
+  </div>
 
-<div class="card">
-<h3>1. Environmental Compliance</h3>
-<span class="standard">ISO 14001:2015 – EMS</span>
-<ul>
-<li>Environmental Management Systems</li>
-<li>Environmental aspects and impact assessment</li>
-<li>Waste management and pollution prevention</li>
-<li>Environmental compliance documentation</li>
-<li>Environmental performance monitoring support</li>
-</ul>
-</div>
+  <div class="cert-grid">
 
-<div class="card">
-<h3>2. Occupational Health & Safety</h3>
-<span class="standard">ISO 45001:2018 – OHSMS</span>
-<ul>
-<li>Occupational Health and Safety Management Systems</li>
-<li>Workplace safety procedures</li>
-<li>Prevention of work-related injuries and ill health</li>
-<li>Incident investigation and corrective actions</li>
-<li>Occupational health and safety compliance support</li>
-</ul>
-</div>
+   <div class="cert-card reveal">
+    <div class="service-icon">☪️</div>
+    <h3>Halal Certification</h3>
+    <p>
+     Ingredient assessment, documentation, manufacturing
+     process review and certification readiness support.
+    </p>
+   </div>
 
-<div class="card">
-<h3>3. EHS Risk Assessment</h3>
-<span class="standard">ISO 31000:2018 – Risk Management</span>
-<ul>
-<li>Hazard Identification and Risk Assessment (HIRA)</li>
-<li>Workplace risk assessment</li>
-<li>Environmental risk assessment</li>
-<li>Risk evaluation and mitigation plans</li>
-<li>Risk monitoring and review</li>
-</ul>
-</div>
+   <div class="cert-card reveal">
+    <div class="service-icon">✡️</div>
+    <h3>Kosher Certification</h3>
+    <p>
+     Ingredient documentation, manufacturing process review
+     and certification preparation support.
+    </p>
+   </div>
 
-<div class="card">
-<h3>4. SMETA Audit Readiness</h3>
-<span class="standard">SMETA 7.0 – Sedex Audit Methodology</span>
-<ul>
-<li>Workplace health and safety requirements</li>
-<li>Environmental practices</li>
-<li>Labour standards and business ethics</li>
-<li>Documentation and evidence review</li>
-<li>Corrective action support</li>
-</ul>
-</div>
+   <div class="cert-card reveal">
+    <div class="service-icon">🌱</div>
+    <h3>Vegan Certification</h3>
+    <p>
+     Ingredient and processing assessment,
+     documentation and certification readiness support.
+    </p>
+   </div>
 
-<div class="card">
-<h3>5. Training & Awareness</h3>
-<span class="standard">ISO 45001:2018 – Clauses 7.2 & 7.3</span>
-<span class="standard">ISO 14001:2015 – Clauses 7.2 & 7.3</span>
-<ul>
-<li>Workplace health and safety training</li>
-<li>Environmental awareness programmes</li>
-<li>Emergency preparedness training</li>
-<li>Employee safety awareness</li>
-<li>Competence and awareness documentation</li>
-</ul>
-</div>
+   <div class="cert-card reveal">
+    <div class="service-icon">🌿</div>
+    <h3>Organic Certification</h3>
+    <p>
+     Support for organic certification documentation
+     and preparation under applicable Indian organic
+     certification systems.
+    </p>
+    <p><strong>NPOP | PGS-India</strong></p>
+    <p>
+     Includes input and ingredient assessment, traceability,
+     supplier documentation, processing records, organic
+     labelling review and audit readiness.
+    </p>
+   </div>
 
-</div>
-
+  </div>
+ </div>
 </section>
 
-<section id="industries" class="industries reveal">
+<!-- EHS -->
 
-<div class="section-title">
-<h2>Industries We Serve</h2>
-<p>Compliance support for established manufacturers, exporters and growing businesses.</p>
-</div>
+<section id="ehs" class="ehs-section">
+ <div class="container">
 
-<div class="grid">
+  <div class="section-title reveal">
+   <div class="eyebrow">Workplace & Environmental Compliance</div>
+   <h2>Environment, Health & Safety (EHS)</h2>
+   <p>
+    Supporting organisations in strengthening workplace safety,
+    environmental responsibility and management system compliance.
+   </p>
+  </div>
 
-<div class="industry-card">
-<h3>Food Manufacturing</h3>
-<p>Processed foods, snacks, bakery, confectionery and packaged foods.</p>
-</div>
+  <div class="ehs-grid">
 
-<div class="industry-card">
-<h3>Beverages</h3>
-<p>Tea, coffee, packaged drinking water and beverage manufacturers.</p>
-</div>
+   <div class="ehs-card reveal">
+    <div class="service-icon">🌿</div>
+    <h3>Environmental Compliance</h3>
+    <p>
+     Support for environmental compliance documentation,
+     environmental aspects and impacts assessment,
+     waste management and applicable requirements.
+    </p>
+   </div>
 
-<div class="industry-card">
-<h3>Ingredients</h3>
-<p>Food ingredients, colours, extracts and speciality ingredients.</p>
-</div>
+   <div class="ehs-card reveal">
+    <div class="service-icon">🦺</div>
+    <h3>Occupational Health & Safety</h3>
+    <p>
+     Workplace hazard identification, risk assessment,
+     safety procedures, incident reporting and
+     occupational health and safety documentation.
+    </p>
+   </div>
 
-<div class="industry-card">
-<h3>Agro & Seafood</h3>
-<p>Fruits and vegetables, spices, seafood and agricultural products.</p>
-</div>
+   <div class="ehs-card reveal">
+    <div class="service-icon">📘</div>
+    <h3>ISO 45001:2018</h3>
+    <p>
+     Documentation development, gap assessment,
+     internal audit preparation and implementation
+     support for Occupational Health & Safety Management Systems.
+    </p>
+   </div>
 
-<div class="industry-card">
-<h3>Importers & Exporters</h3>
-<p>Regulatory documentation and international market compliance.</p>
-</div>
+   <div class="ehs-card reveal">
+    <div class="service-icon">📊</div>
+    <h3>EHS Risk Assessment</h3>
+    <p>
+     Assistance with EHS policies, risk registers,
+     workplace safety procedures, corrective actions
+     and compliance monitoring documentation.
+    </p>
+   </div>
 
-<div class="industry-card">
-<h3>Emerging Businesses</h3>
-<p>Start-ups, SMEs and growing food businesses.</p>
-</div>
+   <div class="ehs-card reveal">
+    <div class="service-icon">🏢</div>
+    <h3>SMETA Audit Readiness</h3>
+    <p>
+     Preparation support for Sedex Members Ethical Trade Audit,
+     including documentation review, gap assessment
+     and corrective action readiness.
+    </p>
+   </div>
 
-</div>
+   <div class="ehs-card reveal">
+    <div class="service-icon">🎓</div>
+    <h3>Training & Awareness</h3>
+    <p>
+     Employee awareness programmes, workplace safety practices,
+     hygiene awareness and management system implementation.
+    </p>
+   </div>
 
+  </div>
+ </div>
 </section>
 
-<section class="why reveal">
+<!-- INDUSTRIES -->
 
-<div class="section-title">
-<h2>Why Work With Us?</h2>
-<p>Clear advice, practical documentation and support focused on helping businesses build and maintain compliance.</p>
-</div>
+<section id="industries" class="light-section">
+ <div class="container">
 
-<div class="grid">
+  <div class="section-title reveal">
+   <div class="eyebrow">Industry Experience</div>
+   <h2>Industries We Serve</h2>
+   <p>
+    Supporting diverse businesses across the food manufacturing
+    and supply chain ecosystem.
+   </p>
+  </div>
 
-<div class="card">
-<h3>17+ Years of Experience</h3>
-<p>Food industry exposure across manufacturing, quality and regulatory affairs.</p>
-</div>
+  <div class="industries-grid">
 
-<div class="card">
-<h3>Practical Regulatory Understanding</h3>
-<p>Compliance support connected to day-to-day business operations.</p>
-</div>
+   <div class="industry reveal"><span>🥫</span>Food Processing</div>
+   <div class="industry reveal"><span>🥤</span>Beverages & Water</div>
+   <div class="industry reveal"><span>🍪</span>Snacks & Bakery</div>
+   <div class="industry reveal"><span>🌶️</span>Spices & Ingredients</div>
+   <div class="industry reveal"><span>🍵</span>Tea & Coffee</div>
+   <div class="industry reveal"><span>🐟</span>Seafood</div>
+   <div class="industry reveal"><span>🥭</span>Fruits & Vegetables</div>
+   <div class="industry reveal"><span>🌍</span>Importers & Exporters</div>
 
-<div class="card">
-<h3>International Compliance Exposure</h3>
-<p>Support for selected US, EU, GCC and other export-market requirements.</p>
-</div>
-
-<div class="card">
-<h3>Audit & Certification Expertise</h3>
-<p>Gap assessments, documentation and audit preparedness.</p>
-</div>
-
-<div class="card">
-<h3>Business-Focused Solutions</h3>
-<p>Recommendations shaped around product and operational needs.</p>
-</div>
-
-<div class="card">
-<h3>Documentation & Implementation</h3>
-<p>Structured support from planning through implementation.</p>
-</div>
-
-</div>
-
+  </div>
+ </div>
 </section>
 
-<section id="approach" class="approach reveal">
+<!-- WHY CHOOSE US -->
 
-<div class="section-title">
-<h2>Our Approach</h2>
-<p>A structured process designed to make compliance work practical and manageable.</p>
-</div>
+<section>
+ <div class="container">
 
-<div class="grid">
+  <div class="section-title reveal">
+   <div class="eyebrow">Why Choose GFCP</div>
+   <h2>Practical Compliance. Sustainable Results.</h2>
+   <p>
+    We believe compliance should be practical,
+    understandable and integrated into business operations.
+   </p>
+  </div>
 
-<div class="step">
-<div class="step-number">01</div>
-<h3>Understand</h3>
-<p>Understand your business, products and regulatory requirements.</p>
-</div>
+  <div class="why-grid">
 
-<div class="step">
-<div class="step-number">02</div>
-<h3>Assess</h3>
-<p>Identify compliance gaps and potential regulatory risks.</p>
-</div>
+   <div class="why-card reveal">
+    <h3>Industry Experience</h3>
+    <p>
+     More than 17 years of experience across multiple
+     food industry sectors.
+    </p>
+   </div>
 
-<div class="step">
-<div class="step-number">03</div>
-<h3>Develop</h3>
-<p>Prepare appropriate documentation and compliance systems.</p>
-</div>
+   <div class="why-card reveal">
+    <h3>Practical Approach</h3>
+    <p>
+     Solutions focused on actual manufacturing practices,
+     documentation and implementation.
+    </p>
+   </div>
 
-<div class="step">
-<div class="step-number">04</div>
-<h3>Implement</h3>
-<p>Support implementation, training and audit readiness.</p>
-</div>
+   <div class="why-card reveal">
+    <h3>Regulatory Understanding</h3>
+    <p>
+     Focus on applicable national and international
+     regulatory requirements.
+    </p>
+   </div>
 
-</div>
+   <div class="why-card reveal">
+    <h3>Business-Oriented Support</h3>
+    <p>
+     Helping businesses improve compliance while
+     considering operational requirements.
+    </p>
+   </div>
 
+  </div>
+ </div>
 </section>
+
+<!-- OUR APPROACH -->
+
+<section class="light-section">
+ <div class="container">
+
+  <div class="section-title reveal">
+   <div class="eyebrow">Our Methodology</div>
+   <h2>Our Approach</h2>
+   <p>
+    A structured approach to identifying compliance gaps
+    and supporting sustainable improvements.
+   </p>
+  </div>
+
+  <div class="approach-grid">
+
+   <div class="approach-card reveal">
+    <div class="approach-number">1</div>
+    <h3>Understand</h3>
+    <p>Understand operations, products and regulatory requirements.</p>
+   </div>
+
+   <div class="approach-card reveal">
+    <div class="approach-number">2</div>
+    <h3>Assess</h3>
+    <p>Review existing systems and identify compliance gaps.</p>
+   </div>
+
+   <div class="approach-card reveal">
+    <div class="approach-number">3</div>
+    <h3>Implement</h3>
+    <p>Develop documentation and support corrective actions.</p>
+   </div>
+
+   <div class="approach-card reveal">
+    <div class="approach-number">4</div>
+    <h3>Improve</h3>
+    <p>Support continuous improvement and audit readiness.</p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- CALL TO ACTION -->
 
 <section class="cta">
+ <div class="container reveal">
 
-<h2>Let's Strengthen Your Compliance Programme</h2>
+  <div class="eyebrow">Let's Move Forward Together</div>
 
-<p>Looking for food regulatory, quality, food safety or EHS assistance?</p>
+  <h2>Ready to Strengthen Your Compliance Journey?</h2>
 
-<a href="https://wa.me/919821930659" class="button">Contact Us Today</a>
+  <p>
+   Whether you are a start-up establishing your first food safety
+   system, an established manufacturer improving compliance,
+   or an exporter entering international markets,
+   GFCP is ready to support your journey.
+  </p>
 
+  <a href="#contact" class="button">Connect With Our Team →</a>
+
+ </div>
 </section>
 
-<section id="contact" class="contact reveal">
+<!-- CONTACT -->
 
-<div class="section-title">
-<h2>Let's Work Together</h2>
-<p>Contact us to discuss your regulatory and food safety requirements.</p>
-</div>
+<section id="contact" class="contact-section">
+ <div class="container">
 
-<div class="contact-box">
+  <div class="contact-box reveal">
 
-<h3>GLOBAL FOOD COMPLIANCE PARTNERS</h3>
+   <div class="eyebrow">Get In Touch</div>
 
-<p><strong>Email:</strong><br>
-<a href="mailto:foodregulatory.compliance@gmail.com">
-foodregulatory.compliance@gmail.com
-</a></p>
+   <h2>Let's Build a Safer Food Industry Together!</h2>
 
-<p><strong>Phone / WhatsApp:</strong><br>
-<a href="https://wa.me/919821930659" target="_blank">
-+91 98219 30659
-</a></p>
+   <p>
+    Looking for support with food regulatory affairs,
+    food safety, quality management, EHS, organic certification
+    or export compliance? Let's discuss your requirements.
+   </p>
 
-<p><strong>Location:</strong><br>
-India | Supporting businesses internationally</p>
+   <div class="contact-details">
 
-<a href="https://wa.me/919821930659" class="button" target="_blank">
-Send a WhatsApp Enquiry
-</a>
+    <p>
+     Email:
+     <a href="mailto:foodregulatory.compliance@gmail.com">
+      foodregulatory.compliance@gmail.com
+     </a>
+    </p>
 
-</div>
+    <p>
+     Phone / WhatsApp:
+     <a href="https://wa.me/919821930659">
+      +91 98219 30659
+     </a>
+    </p>
 
+    <p>India | Supporting Businesses Internationally</p>
+
+   </div>
+
+   <a href="mailto:foodregulatory.compliance@gmail.com" class="button">
+    Send an Enquiry →
+   </a>
+
+   <a href="https://wa.me/919821930659"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="button button-outline">
+    WhatsApp Us
+   </a>
+
+  </div>
+ </div>
 </section>
+
+<!-- FOOTER -->
 
 <footer>
+ <div class="container">
 
-<p>© 2026 Global Food Compliance Partners. All Rights Reserved.</p>
+  <p><strong>GLOBAL FOOD COMPLIANCE PARTNERS</strong></p>
 
-<p>Your Partner in Food Safety, Quality & Regulatory Compliance.</p>
+  <p>Your Partner in Food Safety, Quality & Regulatory Compliance.</p>
 
-<p>Independent consultancy support. Regulatory approvals and certifications remain subject to the relevant authorities and certification bodies.</p>
+  <p>
+   © <span id="year"></span> Global Food Compliance Partners.
+   All Rights Reserved.
+  </p>
 
+ </div>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/919821930659" target="_blank">
-WhatsApp Us
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a href="https://wa.me/919821930659"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contact us on WhatsApp">
+ ☎
 </a>
+
+<!-- ANIMATION SCRIPT -->
 
 <script>
 
-const revealElements = document.querySelectorAll(".reveal");
+// Automatic copyright year
+document.getElementById("year").textContent =
+ new Date().getFullYear();
 
-const observer = new IntersectionObserver((entries) => {
-
-entries.forEach(entry => {
-
-if(entry.isIntersecting) {
-entry.target.classList.add("active");
-}
-
-});
-
+// Scroll reveal animation
+const revealObserver = new IntersectionObserver((entries)=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("visible");
+   revealObserver.unobserve(entry.target);
+  }
+ });
 },{threshold:0.12});
 
-revealElements.forEach(element => {
-observer.observe(element);
+document.querySelectorAll(".reveal").forEach(element=>{
+ revealObserver.observe(element);
+});
+
+// Animated experience counter
+const counterObserver = new IntersectionObserver((entries)=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+
+   const counter = entry.target;
+   const target = Number(counter.dataset.target);
+   const suffix = counter.dataset.suffix || "";
+   const duration = 1800;
+   const startTime = performance.now();
+
+   function updateCounter(now){
+    const progress = Math.min((now-startTime)/duration,1);
+    const eased = 1-Math.pow(1-progress,3);
+    counter.textContent = Math.floor(target*eased)+suffix;
+
+    if(progress<1){
+     requestAnimationFrame(updateCounter);
+    }
+   }
+
+   requestAnimationFrame(updateCounter);
+   counterObserver.unobserve(counter);
+  }
+ });
+},{threshold:0.5});
+
+document.querySelectorAll(".counter").forEach(counter=>{
+ counterObserver.observe(counter);
 });
 
 </script>
 
 </body>
 </html>
-```

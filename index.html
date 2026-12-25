@@ -1,781 +1,1112 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>FSSAI & Food Safety Consultant in India | Global Food Compliance Partners</title>
-
-<meta name="description" content="Global Food Compliance Partners provides FSSAI, HACCP, GMP, GHP, US FDA, FSMA, food labelling and international food regulatory compliance consultancy services across India.">
-
-<meta name="google-site-verification" content="9ijzFgl5C0YkQ3pqbEHGYqId3H3d-KRX6tUjHb3OiUv4">
-
-<meta name="robots" content="index, follow">
-
-<link rel="canonical" href="https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/">
-
-<meta property="og:title" content="FSSAI & Food Safety Consultant | Global Food Compliance Partners">
-<meta property="og:description" content="Your Partner in Food Safety, Quality & Regulatory Compliance.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/">
-
-<meta name="theme-color" content="#102b46">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Global Food Compliance Partners",
-  "url": "https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/",
-  "email": "sandeepkumarashoksharma@gmail.com",
-  "telephone": "+91 98219 30659",
-  "description": "Food safety, FSSAI, HACCP, GMP, GHP and international food regulatory compliance consultancy.",
-  "areaServed": {
-    "@type": "Country",
-    "name": "India"
-  },
-  "knowsAbout": [
-    "FSSAI Compliance",
-    "Food Safety Management Systems",
-    "HACCP",
-    "GMP",
-    "GHP",
-    "US FDA Compliance",
-    "FSMA",
-    "Food Labelling",
-    "Regulatory Affairs",
-    "Food Safety Audits",
-    "Export Compliance"
-  ]
-}
-</script>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: #344054;
-    line-height: 1.7;
-}
-
-.container {
-    width: 90%;
-    max-width: 1150px;
-    margin: auto;
-}
-
-header {
-    background: #ffffff;
-    padding: 18px 0;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
-}
-
-.nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-}
-
-.logo {
-    color: #102b46;
-    font-size: 20px;
-    font-weight: bold;
-    line-height: 1.3;
-}
-
-.logo span {
-    display: block;
-    color: #16845b;
-    font-size: 12px;
-    letter-spacing: 3px;
-}
-
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 22px;
-}
-
-nav a {
-    text-decoration: none;
-    color: #102b46;
-    font-weight: bold;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #16845b;
-}
-
-.hero {
-    background: linear-gradient(120deg, #102b46, #126447);
-    color: white;
-    padding: 110px 0;
-}
-
-.hero h1 {
-    font-size: 46px;
-    line-height: 1.2;
-    margin: 20px 0;
-}
-
-.hero h1 span {
-    color: #8de0b6;
-}
-
-.hero p {
-    font-size: 18px;
-    max-width: 750px;
-    margin-bottom: 30px;
-    color: #e5eee9;
-}
-
-.hero-label {
-    color: #f0c66f;
-    font-weight: bold;
-    letter-spacing: 2px;
-    font-size: 13px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 13px 25px;
-    margin: 5px 8px 5px 0;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.btn-primary {
-    background: #d5a84c;
-    color: #102b46;
-}
-
-.btn-outline {
-    border: 1px solid white;
-    color: white;
-}
-
-section {
-    padding: 75px 0;
-}
-
-.section-title {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.section-title small {
-    color: #16845b;
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.section-title h2 {
-    color: #102b46;
-    font-size: 32px;
-    margin: 8px 0;
-}
-
-.section-title p {
-    max-width: 750px;
-    margin: auto;
-}
-
-.about,
-.industries,
-.contact {
-    background: #f4f8f6;
-}
-
-.about-grid {
-    display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    gap: 40px;
-    align-items: center;
-}
-
-.about h2 {
-    color: #102b46;
-    font-size: 30px;
-    margin-bottom: 18px;
-}
-
-.about p {
-    margin-bottom: 15px;
-}
-
-.expertise-box {
-    background: #102b46;
-    color: white;
-    padding: 30px;
-    border-radius: 10px;
-    border-bottom: 5px solid #d5a84c;
-}
-
-.expertise-box h3 {
-    color: #f0c66f;
-    margin-bottom: 15px;
-}
-
-.expertise-box ul {
-    list-style: none;
-}
-
-.expertise-box li {
-    padding: 8px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.15);
-}
-
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.service-card {
-    background: white;
-    padding: 26px;
-    border: 1px solid #e5ece8;
-    border-radius: 9px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-}
-
-.service-card h3 {
-    color: #102b46;
-    font-size: 18px;
-    margin: 12px 0;
-}
-
-.service-card p {
-    font-size: 14px;
-}
-
-.service-icon {
-    font-size: 32px;
-}
-
-.industry-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 15px;
-}
-
-.industry {
-    background: white;
-    padding: 22px 12px;
-    text-align: center;
-    border-radius: 8px;
-    font-weight: bold;
-    color: #102b46;
-    border-bottom: 3px solid #16845b;
-}
-
-.why-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.why-card {
-    padding: 22px;
-    background: #f4f8f6;
-    border-left: 4px solid #16845b;
-}
-
-.why-card h3 {
-    color: #102b46;
-    margin-bottom: 8px;
-}
-
-.approach {
-    background: #102b46;
-    color: white;
-}
-
-.approach .section-title h2 {
-    color: white;
-}
-
-.approach .section-title p {
-    color: #e5eee9;
-}
-
-.steps {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-.step {
-    text-align: center;
-    padding: 15px;
-}
-
-.step-number {
-    width: 48px;
-    height: 48px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0 auto 15px;
-    background: #d5a84c;
-    color: #102b46;
-    border-radius: 50%;
-    font-size: 20px;
-    font-weight: bold;
-}
-
-.step h3 {
-    color: #8de0b6;
-    margin-bottom: 8px;
-}
-
-.contact-box {
-    background: white;
-    padding: 40px;
-    max-width: 850px;
-    margin: auto;
-    text-align: center;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
-}
-
-.contact-box h2 {
-    color: #102b46;
-    font-size: 29px;
-    margin-bottom: 15px;
-}
-
-.contact-details {
-    margin: 25px 0;
-    line-height: 2.2;
-}
-
-.contact-details a {
-    color: #16845b;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.whatsapp {
-    background: #20b968;
-    color: white;
-    padding: 13px 18px;
-    border-radius: 30px;
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    text-decoration: none;
-    font-weight: bold;
-    z-index: 1001;
-}
-
-footer {
-    background: #091e31;
-    color: #dce7e1;
-    padding: 30px 0;
-    text-align: center;
-    font-size: 14px;
-}
-
-footer strong {
-    color: white;
-}
-
-@media (max-width: 850px) {
-    .nav {
-        flex-direction: column;
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FSSAI & Food Safety Consultant in India | Global Food Compliance Partners</title>
+
+    <meta name="description" content="Global Food Compliance Partners provides FSSAI, HACCP, GMP, GHP, US FDA, FSMA, food labelling, ISO 45001, SHE, SMETA, Halal, Kosher and Vegan compliance consultancy services across India and internationally.">
+
+    <meta name="keywords" content="FSSAI Consultant India, Food Safety Consultant Mumbai, Food Regulatory Consultant, HACCP Consultant, GMP GHP, US FDA Compliance, FSMA, Food Labelling, ISO 45001, SHE Compliance, SMETA Audit, Halal Certification Support, Kosher Certification Support, Vegan Certification Support">
+
+    <meta name="author" content="Global Food Compliance Partners">
+    <meta name="robots" content="index, follow">
+
+    <meta name="google-site-verification" content="9ijzFgl5C0YkQ3pqbEHGYqId3H3d-KRX6tUjHb3OiUv4">
+
+    <link rel="canonical" href="https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/">
+
+    <meta property="og:title" content="Global Food Compliance Partners">
+    <meta property="og:description" content="Your Partner in Food Safety, Quality & Regulatory Compliance.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+            color: #263238;
+            background: #ffffff;
+        }
+
+        :root {
+            --navy: #102a43;
+            --green: #16845b;
+            --gold: #d6a642;
+            --light: #f4f8f7;
+            --text: #263238;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        header {
+            background: var(--navy);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+
+        .navbar {
+            min-height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: bold;
+            color: white;
+            line-height: 1.3;
+        }
+
+        .logo span {
+            display: block;
+            font-size: 11px;
+            color: var(--gold);
+            letter-spacing: 1.5px;
+            font-weight: normal;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #102a43, #176b58);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #f3c969;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 850px;
+            margin: 0 auto 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            padding: 13px 27px;
+            border-radius: 5px;
+            font-weight: bold;
+            margin: 7px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: var(--navy);
+        }
+
+        section {
+            padding: 75px 0;
+            scroll-margin-top: 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            color: var(--navy);
+            font-size: 31px;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #60717c;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-content h3 {
+            color: var(--green);
+            margin-bottom: 15px;
+            font-size: 23px;
+        }
+
+        .about-box {
+            background: var(--light);
+            padding: 30px;
+            border-left: 5px solid var(--green);
+            border-radius: 8px;
+        }
+
+        .about-box h3 {
+            color: var(--navy);
+        }
+
+        .expertise {
+            background: var(--light);
+        }
+
+        .expertise-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .expertise-item {
+            background: white;
+            padding: 20px;
+            border-radius: 7px;
+            border-bottom: 3px solid var(--green);
+            text-align: center;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 27px;
+            border-radius: 9px;
+            box-shadow: 0 3px 16px rgba(0,0,0,0.08);
+            border-top: 4px solid var(--green);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 7px 22px rgba(0,0,0,0.13);
+        }
+
+        .service-card h3 {
+            color: var(--navy);
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            font-size: 14px;
+            color: #52616b;
+        }
+
+        .service-card ul {
+            padding-left: 20px;
+            margin-top: 12px;
+            font-size: 14px;
+            color: #52616b;
+        }
+
+        .service-card li {
+            margin-bottom: 5px;
+        }
+
+        .certification {
+            background: var(--light);
+        }
+
+        .certification .service-card {
+            border-top-color: var(--gold);
+        }
+
+        .certification-note {
+            margin-top: 30px;
+            padding: 18px 22px;
+            background: #fff8e8;
+            border-left: 4px solid var(--gold);
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .industries {
+            background: white;
+        }
+
+        .industry-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .industry-item {
+            background: var(--light);
+            padding: 22px;
+            border-radius: 7px;
+            text-align: center;
+            color: var(--navy);
+            font-weight: 600;
+        }
+
+        .why {
+            background: var(--navy);
+            color: white;
+        }
+
+        .why .section-title h2,
+        .why .section-title p {
+            color: white;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .why-card {
+            background: rgba(255,255,255,0.08);
+            padding: 25px;
+            border-radius: 8px;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .why-card h3 {
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        .approach {
+            background: var(--light);
+        }
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .approach-card {
+            background: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+        }
+
+        .approach-card .number {
+            width: 42px;
+            height: 42px;
+            line-height: 42px;
+            background: var(--green);
+            color: white;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            font-weight: bold;
+        }
+
+        .contact {
+            background: white;
+        }
+
+        .contact-box {
+            background: var(--light);
+            padding: 35px;
+            border-radius: 10px;
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .contact-box h3 {
+            color: var(--navy);
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .contact-details {
+            margin: 20px 0;
+            font-size: 17px;
+        }
+
+        .contact-details a {
+            color: var(--green);
+            font-weight: bold;
+        }
+
+        footer {
+            background: #0b1f32;
+            color: white;
+            padding: 30px 15px;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .footer-links {
+            margin: 15px 0;
+        }
+
+        .footer-links a {
+            color: var(--gold);
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        .whatsapp {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            z-index: 999;
+            background: #25D366;
+            color: white;
+            padding: 13px 19px;
+            border-radius: 30px;
+            font-weight: bold;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+        }
+
+        .whatsapp:hover {
+            background: #128C7E;
+        }
+
+        @media(max-width: 900px) {
+            .service-grid,
+            .industry-grid,
+            .why-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .approach-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                padding: 15px 0;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 65px 15px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .section-title h2 {
+                font-size: 25px;
+            }
+
+            .service-grid,
+            .industry-grid,
+            .why-grid,
+            .expertise-list,
+            .approach-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+            .contact-box {
+                padding: 25px 15px;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Global Food Compliance Partners",
+        "url": "https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/",
+        "email": "sandeepkumarashoksharma@gmail.com",
+        "telephone": "+919821930659",
+        "description": "Food safety, quality assurance, regulatory compliance, occupational health and safety, environmental and ethical trade consultancy services.",
+        "areaServed": ["India", "International"],
+        "knowsAbout": [
+            "FSSAI Regulatory Compliance",
+            "Food Safety Management Systems",
+            "HACCP",
+            "GMP",
+            "GHP",
+            "US FDA",
+            "FSMA",
+            "Food Labelling",
+            "Export Compliance",
+            "Halal Certification Support",
+            "Kosher Certification Support",
+            "Vegan Certification Support",
+            "Safety Health and Environment",
+            "ISO 45001",
+            "SMETA Audit Readiness"
+        ]
     }
-
-    nav {
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .hero h1 {
-        font-size: 36px;
-    }
-
-    .about-grid,
-    .services-grid,
-    .why-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .industry-grid,
-    .steps {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
-@media (max-width: 560px) {
-    section {
-        padding: 55px 0;
-    }
-
-    .hero {
-        padding: 75px 0;
-    }
-
-    .hero h1 {
-        font-size: 31px;
-    }
-
-    .about-grid,
-    .services-grid,
-    .why-grid,
-    .industry-grid,
-    .steps {
-        grid-template-columns: 1fr;
-    }
-
-    .section-title h2 {
-        font-size: 26px;
-    }
-
-    .contact-box {
-        padding: 25px 18px;
-    }
-}
-</style>
+    </script>
 </head>
 
 <body>
 
 <header>
-<div class="container nav">
-<a href="#home" class="logo">
-GLOBAL FOOD COMPLIANCE
-<span>PARTNERS</span>
-</a>
+    <div class="container navbar">
+        <a href="#home" class="logo">
+            GLOBAL FOOD COMPLIANCE
+            <span>PARTNERS</span>
+        </a>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#industries">Industries</a>
-<a href="#contact">Contact</a>
-</nav>
-</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#certification">Certifications</a>
+            <a href="#safety">SHE & Safety</a>
+            <a href="#industries">Industries</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
 </header>
 
 <section class="hero" id="home">
-<div class="container">
-<div class="hero-label">FOOD SAFETY • QUALITY • REGULATORY COMPLIANCE</div>
+    <div class="container">
+        <h1>
+            FSSAI & Food Safety Consultancy
+            <br>
+            <span>Quality & Regulatory Compliance in India</span>
+        </h1>
 
-<h1>FSSAI & Food Safety Consultancy<br>
-<span>Quality & Regulatory Compliance in India</span></h1>
+        <p>
+            Your Partner in Food Safety, Quality & Regulatory Compliance.
+            Supporting food manufacturers, processors, ingredient suppliers,
+            importers and exporters with practical compliance solutions.
+        </p>
 
-<p>
-Empowering food businesses to achieve regulatory confidence,
-strengthen food safety systems and access global markets
-through practical compliance solutions.
-</p>
-
-<a href="#services" class="btn btn-primary">Explore Our Services</a>
-<a href="#contact" class="btn btn-outline">Contact Us</a>
-</div>
+        <a href="#services" class="btn">Explore Our Services</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+    </div>
 </section>
 
-<section class="about" id="about">
-<div class="container about-grid">
+<section id="about">
+    <div class="container">
+        <div class="section-title">
+            <h2>About Global Food Compliance Partners</h2>
+            <p>
+                Practical expertise. Regulatory confidence. Sustainable compliance.
+            </p>
+        </div>
 
-<div>
-<h2>About Global Food Compliance Partners</h2>
+        <div class="about-content">
+            <div>
+                <h3>Your Partner in Compliance Excellence</h3>
 
-<p>
-Global Food Compliance Partners is a food safety, quality
-assurance and regulatory compliance consultancy supporting
-food manufacturers, processors, ingredient businesses,
-importers and exporters.
-</p>
+                <p>
+                    Global Food Compliance Partners is an independent consultancy
+                    providing food safety, quality assurance, regulatory affairs
+                    and compliance support to businesses in India and internationally.
+                </p>
 
-<p>
-With over 17 years of professional experience across diverse
-food industry sectors, our approach combines regulatory
-understanding, practical implementation and a strong
-commitment to food safety.
-</p>
+                <br>
 
-<p>
-We help businesses understand applicable requirements,
-strengthen their systems, prepare for audits and improve
-their regulatory readiness for domestic and international markets.
-</p>
+                <p>
+                    With over 17 years of professional experience across food
+                    manufacturing and processing sectors, our focus is to help
+                    organisations strengthen their compliance systems, improve
+                    operational practices and prepare confidently for regulatory
+                    inspections, customer audits and certification assessments.
+                </p>
 
-<a href="#contact" class="btn btn-primary">Discuss Your Requirements</a>
-</div>
+                <br>
 
-<div class="expertise-box">
-<h3>Our Core Expertise</h3>
-<ul>
-<li>Food Regulatory Affairs & Compliance</li>
-<li>Food Safety Management Systems</li>
-<li>FSSAI & Food Labelling Compliance</li>
-<li>HACCP, GMP & GHP Implementation</li>
-<li>Food Safety Audits & Pre-Audit Readiness</li>
-<li>International Export Compliance Support</li>
-<li>Documentation, RCA & CAPA</li>
-</ul>
-</div>
+                <p>
+                    We provide practical, business-oriented solutions designed
+                    to support both emerging food businesses and established
+                    manufacturers.
+                </p>
+            </div>
 
-</div>
+            <div class="about-box">
+                <h3>Our Professional Expertise</h3>
+
+                <p><strong>Experience:</strong> 17+ Years</p>
+                <p><strong>Qualification:</strong> M.Sc. Chemistry and Food Science</p>
+                <p><strong>Certification:</strong> BRCGS Issue 9 Lead Auditor</p>
+                <p><strong>Training:</strong> FSPCA PCQI</p>
+                <p><strong>Training:</strong> FSSC 22000 V6.1 Internal Auditor</p>
+                <p><strong>Focus:</strong> Food Safety, Regulatory Affairs, Quality and Compliance</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="expertise">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Core Expertise</h2>
+            <p>
+                Integrated compliance support across food safety, quality,
+                regulatory affairs, workplace safety and ethical trade.
+            </p>
+        </div>
+
+        <div class="expertise-list">
+            <div class="expertise-item">FSSAI Regulatory Compliance</div>
+            <div class="expertise-item">Food Safety Management Systems</div>
+            <div class="expertise-item">HACCP & Risk Assessment</div>
+            <div class="expertise-item">Food Labelling & Legal Metrology</div>
+            <div class="expertise-item">US FDA & FSMA Compliance</div>
+            <div class="expertise-item">BRCGS & FSSC 22000 Readiness</div>
+            <div class="expertise-item">Export Regulatory Documentation</div>
+            <div class="expertise-item">Halal, Kosher & Vegan Support</div>
+            <div class="expertise-item">SHE & ISO 45001</div>
+            <div class="expertise-item">SMETA Audit Readiness</div>
+            <div class="expertise-item">GMP, GHP & Hygiene Systems</div>
+            <div class="expertise-item">Quality Assurance & Improvement</div>
+        </div>
+    </div>
 </section>
 
 <section id="services">
-<div class="container">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Consultancy Services</h2>
+            <p>
+                Comprehensive food safety, quality and regulatory compliance
+                solutions for the food industry.
+            </p>
+        </div>
 
-<div class="section-title">
-<small>What We Do</small>
-<h2>Our Consultancy Services</h2>
-<p>
-Practical and structured solutions to help your business
-manage food safety, quality and regulatory requirements.
-</p>
-</div>
+        <div class="service-grid">
 
-<div class="services-grid">
+            <div class="service-card">
+                <h3>1. FSSAI Regulatory Compliance</h3>
+                <p>
+                    Assistance with food business regulatory requirements
+                    and documentation.
+                </p>
+                <ul>
+                    <li>FSSAI licence and registration assistance</li>
+                    <li>Licence modification and renewal support</li>
+                    <li>Regulatory gap assessment</li>
+                    <li>Food safety compliance documentation</li>
+                </ul>
+            </div>
 
-<div class="service-card">
-<div class="service-icon">📋</div>
-<h3>FSSAI Regulatory Compliance</h3>
-<p>Assistance with FSSAI licensing, registration, modifications, regulatory documentation and applicable food safety requirements.</p>
-</div>
+            <div class="service-card">
+                <h3>2. Food Labelling & Claims Review</h3>
+                <p>
+                    Review of food labels and claims against applicable
+                    regulatory requirements.
+                </p>
+                <ul>
+                    <li>FSSAI labelling review</li>
+                    <li>Ingredient declaration</li>
+                    <li>Allergen declaration</li>
+                    <li>Nutrition and claims review</li>
+                    <li>Legal Metrology requirements</li>
+                </ul>
+            </div>
 
-<div class="service-card">
-<div class="service-icon">🏷️</div>
-<h3>Food Labelling & Claims Review</h3>
-<p>Review of food labels, ingredient declarations, nutrition information, allergens, claims and Legal Metrology requirements.</p>
-</div>
+            <div class="service-card">
+                <h3>3. HACCP & FSMS Development</h3>
+                <p>
+                    Development and implementation support for food safety
+                    management systems.
+                </p>
+                <ul>
+                    <li>HACCP plans and hazard analysis</li>
+                    <li>Food safety manuals</li>
+                    <li>GMP and GHP systems</li>
+                    <li>Prerequisite programmes</li>
+                    <li>Standard operating procedures</li>
+                </ul>
+            </div>
 
-<div class="service-card">
-<div class="service-icon">🛡️</div>
-<h3>HACCP & FSMS Development</h3>
-<p>Development and implementation support for HACCP, food safety manuals, SOPs, GMP, GHP and food safety management systems.</p>
-</div>
+            <div class="service-card">
+                <h3>4. NSF & Ingredient Regulatory Support</h3>
+                <p>
+                    Regulatory and technical documentation support for
+                    food ingredients and additives.
+                </p>
+                <ul>
+                    <li>Ingredient regulatory assessment</li>
+                    <li>Food additive compliance review</li>
+                    <li>Technical documentation</li>
+                    <li>Application dossier support</li>
+                </ul>
+            </div>
 
-<div class="service-card">
-<div class="service-icon">🔬</div>
-<h3>NSF & Ingredient Regulatory Support</h3>
-<p>Regulatory assessment and documentation support for food ingredients, additives, colours, extracts and non-specified food applications.</p>
-</div>
+            <div class="service-card">
+                <h3>5. International Regulatory Compliance</h3>
+                <p>
+                    Support for businesses targeting international food markets.
+                </p>
+                <ul>
+                    <li>US FDA and FSMA compliance support</li>
+                    <li>21 CFR Part 117 documentation</li>
+                    <li>FSVP documentation support</li>
+                    <li>EU and GCC regulatory assessment</li>
+                    <li>UAE and Dubai Municipality support</li>
+                </ul>
+            </div>
 
-<div class="service-card">
-<div class="service-icon">🌍</div>
-<h3>International Regulatory Compliance</h3>
-<p>Support for US FDA, FSMA, FSVP, EU, GCC, UAE and other applicable international food regulatory requirements.</p>
-</div>
+            <div class="service-card">
+                <h3>6. Export Documentation & Compliance</h3>
+                <p>
+                    Documentation and regulatory assistance for food exporters.
+                </p>
+                <ul>
+                    <li>GACC registration documentation</li>
+                    <li>Export compliance assessment</li>
+                    <li>APEDA-related documentation support</li>
+                    <li>Product and ingredient documentation</li>
+                </ul>
+            </div>
 
-<div class="service-card">
-<div class="service-icon">🚢</div>
-<h3>Export Documentation & Compliance</h3>
-<p>Assistance with export regulatory documentation, GACC applications, product compliance assessment and market-entry documentation.</p>
-</div>
+            <div class="service-card">
+                <h3>7. Packaged Drinking Water Compliance</h3>
+                <p>
+                    Regulatory, quality and food safety support for packaged
+                    drinking water manufacturers.
+                </p>
+                <ul>
+                    <li>FSSAI regulatory compliance</li>
+                    <li>Water testing scheme implementation support</li>
+                    <li>Plant hygiene assessment</li>
+                    <li>RO, UV and ozonation process SOPs</li>
+                    <li>Quality monitoring records</li>
+                </ul>
+            </div>
 
-<div class="service-card">
-<div class="service-icon">💧</div>
-<h3>Packaged Drinking Water Compliance</h3>
-<p>Support for FSSAI requirements, hygiene systems, water safety documentation, testing records, SOPs and inspection readiness.</p>
-</div>
+            <div class="service-card">
+                <h3>8. Audit & Certification Readiness</h3>
+                <p>
+                    Preparation and improvement support for food safety
+                    audits and certification assessments.
+                </p>
+                <ul>
+                    <li>BRCGS audit readiness</li>
+                    <li>FSSC 22000 readiness</li>
+                    <li>ISO 22000 support</li>
+                    <li>Internal audits</li>
+                    <li>Corrective and preventive actions</li>
+                </ul>
+            </div>
 
-<div class="service-card">
-<div class="service-icon">✅</div>
-<h3>Audit & Certification Readiness</h3>
-<p>Preparation and implementation support for BRCGS, FSSC 22000, ISO 22000, internal audits and customer audits.</p>
-</div>
+            <div class="service-card">
+                <h3>9. Quality Systems & Improvement</h3>
+                <p>
+                    Strengthening quality assurance and operational
+                    control systems.
+                </p>
+                <ul>
+                    <li>Quality assurance systems</li>
+                    <li>Root cause analysis</li>
+                    <li>CAPA implementation</li>
+                    <li>Traceability and recall systems</li>
+                    <li>Complaint management</li>
+                </ul>
+            </div>
 
-<div class="service-card">
-<div class="service-icon">📊</div>
-<h3>Quality Systems & Improvement</h3>
-<p>Support for root cause analysis, CAPA, complaint management, traceability, recall preparedness and continuous improvement.</p>
-</div>
+        </div>
+    </div>
+</section>
 
-</div>
-</div>
+<section class="certification" id="certification">
+    <div class="container">
+        <div class="section-title">
+            <h2>Food Certification Support</h2>
+            <p>
+                Documentation, compliance assessment and audit-readiness
+                assistance for specialised food certification requirements.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <h3>Halal Certification Support</h3>
+                <p>
+                    Assistance to food manufacturers and ingredient suppliers
+                    in preparing for Halal certification.
+                </p>
+                <ul>
+                    <li>Ingredient and raw material assessment</li>
+                    <li>Processing and manufacturing review</li>
+                    <li>Documentation and traceability support</li>
+                    <li>Audit preparation</li>
+                    <li>Certification application coordination</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>Kosher Certification Support</h3>
+                <p>
+                    Documentation and product assessment support for businesses
+                    seeking Kosher certification.
+                </p>
+                <ul>
+                    <li>Ingredient status assessment</li>
+                    <li>Raw material documentation</li>
+                    <li>Manufacturing process review</li>
+                    <li>Product and facility documentation</li>
+                    <li>Audit-readiness support</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>Vegan Certification Support</h3>
+                <p>
+                    Support for food businesses seeking to demonstrate
+                    compliance with vegan product requirements.
+                </p>
+                <ul>
+                    <li>Ingredient and additive assessment</li>
+                    <li>Animal-origin ingredient review</li>
+                    <li>Cross-contamination risk assessment</li>
+                    <li>Supplier declarations</li>
+                    <li>Documentation and audit preparation</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="certification-note">
+            <strong>Important:</strong> Global Food Compliance Partners provides
+            consultancy, documentation, compliance assessment and certification
+            readiness support. Final certification decisions and certificates
+            are issued by the respective authorised certification bodies.
+        </div>
+    </div>
+</section>
+
+<section id="safety">
+    <div class="container">
+        <div class="section-title">
+            <h2>Workplace Safety, Environment & Ethical Trade Compliance</h2>
+            <p>
+                Supporting organisations in strengthening occupational
+                health and safety, environmental practices and responsible
+                business operations.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <h3>Safety, Health & Environment (SHE)</h3>
+                <p>
+                    Practical support to improve workplace safety,
+                    environmental management and employee awareness.
+                </p>
+                <ul>
+                    <li>Workplace safety gap assessment</li>
+                    <li>Hazard identification and risk assessment</li>
+                    <li>Environmental compliance documentation</li>
+                    <li>Emergency preparedness procedures</li>
+                    <li>Safety SOPs and employee training</li>
+                    <li>Incident investigation and CAPA support</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>ISO 45001 – Occupational Health & Safety</h3>
+                <p>
+                    Occupational health and safety management system
+                    documentation and implementation support.
+                </p>
+                <ul>
+                    <li>ISO 45001 gap assessment</li>
+                    <li>OH&S management system documentation</li>
+                    <li>Hazard identification and risk assessment</li>
+                    <li>Legal compliance evaluation</li>
+                    <li>Internal audit support</li>
+                    <li>Certification audit readiness</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>SMETA – Sedex Members Ethical Trade Audit</h3>
+                <p>
+                    Support for organisations preparing for ethical trade
+                    audits and responsible sourcing assessments.
+                </p>
+                <ul>
+                    <li>SMETA audit-readiness assessment</li>
+                    <li>Labour standards documentation support</li>
+                    <li>Workplace health and safety assessment</li>
+                    <li>Environmental documentation support</li>
+                    <li>Business ethics documentation</li>
+                    <li>Corrective Action Plan preparation</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="certification-note">
+            <strong>Scope clarification:</strong> GFCP provides consultancy,
+            documentation, implementation and audit-readiness assistance.
+            ISO certification is issued by an accredited certification body.
+            SMETA is an audit methodology and not a certification.
+        </div>
+    </div>
 </section>
 
 <section class="industries" id="industries">
-<div class="container">
+    <div class="container">
+        <div class="section-title">
+            <h2>Industries We Serve</h2>
+            <p>
+                Supporting businesses across diverse food manufacturing
+                and processing sectors.
+            </p>
+        </div>
 
-<div class="section-title">
-<small>Our Industry Coverage</small>
-<h2>Industries We Serve</h2>
-<p>Supporting businesses across the food manufacturing, processing and supply chain ecosystem.</p>
-</div>
-
-<div class="industry-grid">
-<div class="industry">🥤 Packaged Water & Beverages</div>
-<div class="industry">🍵 Tea & Coffee</div>
-<div class="industry">🥫 Processed Foods</div>
-<div class="industry">🌶️ Spices & Seasonings</div>
-<div class="industry">🍪 Bakery & Confectionery</div>
-<div class="industry">🥭 Fruits & Vegetables</div>
-<div class="industry">🧪 Food Ingredients</div>
-<div class="industry">🚢 Food Importers & Exporters</div>
-</div>
-
-</div>
+        <div class="industry-grid">
+            <div class="industry-item">Food & Beverage Manufacturing</div>
+            <div class="industry-item">Packaged Drinking Water</div>
+            <div class="industry-item">Food Ingredients & Additives</div>
+            <div class="industry-item">Spices & Seasonings</div>
+            <div class="industry-item">Tea & Coffee</div>
+            <div class="industry-item">Bakery & Confectionery</div>
+            <div class="industry-item">Snacks & Extruded Foods</div>
+            <div class="industry-item">Fruits & Vegetables Processing</div>
+            <div class="industry-item">Seafood Processing</div>
+            <div class="industry-item">Nutraceutical & Supplement Businesses</div>
+            <div class="industry-item">Food Importers & Exporters</div>
+            <div class="industry-item">Private Label Manufacturers</div>
+        </div>
+    </div>
 </section>
 
-<section>
-<div class="container">
+<section class="why">
+    <div class="container">
+        <div class="section-title">
+            <h2>Why Choose Global Food Compliance Partners?</h2>
+            <p>
+                Practical solutions backed by industry experience
+                and a commitment to compliance excellence.
+            </p>
+        </div>
 
-<div class="section-title">
-<small>Why Choose Us</small>
-<h2>Compliance That Works in Practice</h2>
-</div>
+        <div class="why-grid">
 
-<div class="why-grid">
+            <div class="why-card">
+                <h3>17+ Years of Experience</h3>
+                <p>
+                    Extensive professional exposure across food manufacturing,
+                    processing, quality assurance and regulatory affairs.
+                </p>
+            </div>
 
-<div class="why-card">
-<h3>Industry Experience</h3>
-<p>More than 17 years of experience in food quality, food safety and regulatory compliance across multiple food industry sectors.</p>
-</div>
+            <div class="why-card">
+                <h3>Practical Industry Approach</h3>
+                <p>
+                    Solutions designed around actual manufacturing operations,
+                    regulatory expectations and business requirements.
+                </p>
+            </div>
 
-<div class="why-card">
-<h3>Practical Approach</h3>
-<p>Solutions designed around actual manufacturing operations, documentation needs and applicable regulatory requirements.</p>
-</div>
+            <div class="why-card">
+                <h3>Integrated Compliance Support</h3>
+                <p>
+                    Support covering food safety, regulatory affairs,
+                    quality systems, occupational safety and ethical trade.
+                </p>
+            </div>
 
-<div class="why-card">
-<h3>Global Perspective</h3>
-<p>Regulatory and documentation support for businesses dealing with domestic and international food markets.</p>
-</div>
-
-<div class="why-card">
-<h3>Audit Readiness</h3>
-<p>Structured support to identify gaps, strengthen records and prepare teams for food safety audits.</p>
-</div>
-
-<div class="why-card">
-<h3>Documentation Excellence</h3>
-<p>Clear, organised and practical compliance documentation aligned with applicable requirements.</p>
-</div>
-
-<div class="why-card">
-<h3>Business-Focused Support</h3>
-<p>Helping businesses understand compliance responsibilities and build stronger food safety systems.</p>
-</div>
-
-</div>
-</div>
+        </div>
+    </div>
 </section>
 
 <section class="approach">
-<div class="container">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Approach</h2>
+            <p>
+                A structured approach to building effective
+                and sustainable compliance systems.
+            </p>
+        </div>
 
-<div class="section-title">
-<small>Our Working Method</small>
-<h2>How We Work</h2>
-<p>A structured approach to understanding your requirements and supporting your compliance journey.</p>
-</div>
+        <div class="approach-grid">
 
-<div class="steps">
+            <div class="approach-card">
+                <div class="number">1</div>
+                <h3>Understand</h3>
+                <p>Understand your business, processes and compliance requirements.</p>
+            </div>
 
-<div class="step">
-<div class="step-number">1</div>
-<h3>Understand</h3>
-<p>Understand your business, products and regulatory needs.</p>
-</div>
+            <div class="approach-card">
+                <div class="number">2</div>
+                <h3>Assess</h3>
+                <p>Identify gaps and evaluate existing systems and practices.</p>
+            </div>
 
-<div class="step">
-<div class="step-number">2</div>
-<h3>Assess</h3>
-<p>Identify compliance gaps and areas requiring improvement.</p>
-</div>
+            <div class="approach-card">
+                <div class="number">3</div>
+                <h3>Implement</h3>
+                <p>Develop documentation, systems and practical corrective actions.</p>
+            </div>
 
-<div class="step">
-<div class="step-number">3</div>
-<h3>Implement</h3>
-<p>Develop documentation and practical improvement plans.</p>
-</div>
+            <div class="approach-card">
+                <div class="number">4</div>
+                <h3>Improve</h3>
+                <p>Support ongoing compliance monitoring and continual improvement.</p>
+            </div>
 
-<div class="step">
-<div class="step-number">4</div>
-<h3>Support</h3>
-<p>Provide follow-up guidance and audit-readiness support.</p>
-</div>
-
-</div>
-</div>
+        </div>
+    </div>
 </section>
 
 <section class="contact" id="contact">
-<div class="container">
+    <div class="container">
+        <div class="section-title">
+            <h2>Connect With Us</h2>
+            <p>
+                Let's work together to strengthen your food safety,
+                quality, regulatory and workplace compliance systems.
+            </p>
+        </div>
 
-<div class="contact-box">
-<h2>Let's Strengthen Your Food Compliance Journey</h2>
+        <div class="contact-box">
+            <h3>Global Food Compliance Partners</h3>
 
-<p>
-Whether you are a food manufacturer, packaged drinking water
-producer, ingredient supplier, importer or exporter, we welcome
-the opportunity to understand your requirements.
-</p>
+            <p>
+                Your Partner in Food Safety, Quality & Regulatory Compliance.
+            </p>
 
-<div class="contact-details">
-<strong>Global Food Compliance Partners</strong><br>
+            <div class="contact-details">
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:sandeepkumarashoksharma@gmail.com">
+                        sandeepkumarashoksharma@gmail.com
+                    </a>
+                </p>
 
-Email:
-<a href="mailto:sandeepkumarashoksharma@gmail.com">
-sandeepkumarashoksharma@gmail.com
-</a>
-<br>
+                <p>
+                    <strong>Phone / WhatsApp:</strong>
+                    <a href="https://wa.me/919821930659" target="_blank">
+                        +91 98219 30659
+                    </a>
+                </p>
 
-Phone / WhatsApp:
-<a href="https://wa.me/919821930659" target="_blank" rel="noopener">
-+91 98219 30659
-</a>
-<br>
+                <p><strong>Location:</strong> India | Supporting Businesses Internationally</p>
+            </div>
 
-Location: India | Supporting Businesses Internationally
-</div>
+            <a href="mailto:sandeepkumarashoksharma@gmail.com" class="btn">
+                Send an Email
+            </a>
 
-<a class="btn btn-primary"
-href="mailto:sandeepkumarashoksharma@gmail.com?subject=Food%20Compliance%20Consultancy%20Enquiry">
-Send an Email
-</a>
-
-<a class="btn"
-style="background:#20b968;color:white;"
-href="https://wa.me/919821930659?text=Hello%2C%20I%20would%20like%20to%20discuss%20food%20compliance%20consultancy"
-target="_blank" rel="noopener">
-WhatsApp Us
-</a>
-
-</div>
-</div>
+            <a href="https://wa.me/919821930659" target="_blank" class="btn">
+                WhatsApp Us
+            </a>
+        </div>
+    </div>
 </section>
 
 <footer>
-<div class="container">
-<strong>GLOBAL FOOD COMPLIANCE PARTNERS</strong>
-<p>Your Partner in Food Safety, Quality & Regulatory Compliance.</p>
-<p>India | Supporting Businesses Internationally</p>
-<br>
-<p>© 2026 Global Food Compliance Partners. All Rights Reserved.</p>
-</div>
+    <div class="container">
+        <h3>GLOBAL FOOD COMPLIANCE PARTNERS</h3>
+
+        <p>Your Partner in Food Safety, Quality & Regulatory Compliance.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#certification">Certifications</a>
+            <a href="#safety">SHE & Safety</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p>
+            © 2026 Global Food Compliance Partners. All Rights Reserved.
+        </p>
+
+        <p>
+            Independent Consultancy | India & International Markets
+        </p>
+    </div>
 </footer>
 
 <a class="whatsapp"
-href="https://wa.me/919821930659"
-target="_blank"
-rel="noopener">
-WhatsApp
+   href="https://wa.me/919821930659"
+   target="_blank"
+   aria-label="Contact Global Food Compliance Partners on WhatsApp">
+    WhatsApp Us
 </a>
 
 </body>
 </html>
-```

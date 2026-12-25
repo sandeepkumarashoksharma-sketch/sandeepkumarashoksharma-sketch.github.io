@@ -6,7 +6,7 @@
 
 <title>Global Food Compliance Partners | FSSAI, Food Safety & Organic Certification Consultant India</title>
 
-<meta name="description" content="Global Food Compliance Partners provides FSSAI, food regulatory, HACCP, GMP, GHP, US FDA, FSMA, nutritional assessment, organic certification support under NPOP and PGS-India, EHS, ISO 45001, Halal, Kosher, Vegan and international compliance consultancy.">
+<meta name="description" content="Global Food Compliance Partners provides FSSAI, food regulatory, HACCP, GMP, GHP, US FDA, FSMA, nutritional assessment, organic certification support under NPOP and PGS-India, EHS and international compliance consultancy.">
 
 <meta name="keywords" content="FSSAI Consultant India, Food Safety Consultant, Food Regulatory Affairs, HACCP, GMP, GHP, BRCGS, FSSC 22000, US FDA, FSMA, Nutritional Value Assessment, EHS, ISO 45001, SMETA, Halal, Kosher, Vegan, Organic Certification, NPOP, PGS India">
 
@@ -67,100 +67,132 @@
 </script>
 
 <style>
-:root {
+:root{
  --green:#103c2e;
  --green2:#1d5a43;
+ --green3:#09291f;
  --gold:#d4ad63;
  --cream:#f7f6f0;
- --white:#ffffff;
+ --white:#fff;
  --dark:#1e2b25;
  --grey:#68766e;
+ --line:#e5ece6;
+ --shadow:0 18px 50px rgba(11,48,35,.11);
 }
 
-* {
+*{
  margin:0;
  padding:0;
  box-sizing:border-box;
  scroll-behavior:smooth;
 }
 
-body {
+body{
  font-family:'DM Sans',sans-serif;
  color:var(--dark);
  overflow-x:hidden;
  line-height:1.7;
+ background:#fff;
 }
 
-h1,h2,h3 {
+h1,h2,h3{
  font-family:'Playfair Display',serif;
- line-height:1.25;
+ line-height:1.2;
 }
 
-a {
+a{
  text-decoration:none;
  color:inherit;
 }
 
-.container {
- width:90%;
- max-width:1200px;
+.container{
+ width:min(1160px,90%);
  margin:auto;
 }
 
-section {
- padding:90px 0;
+section{
+ padding:92px 0;
+ scroll-margin-top:85px;
 }
 
-.gold {
+.gold{
  color:var(--gold);
 }
 
-/* LOADING INTRO */
+/* READING PROGRESS */
 
-.intro {
+.progress{
+ position:fixed;
+ top:0;
+ left:0;
+ height:4px;
+ width:0;
+ background:var(--gold);
+ z-index:3000;
+ box-shadow:0 0 12px #d4ad63;
+}
+
+/* INTRO ANIMATION */
+
+.intro{
  position:fixed;
  inset:0;
- background:var(--green);
+ background:var(--green3);
  display:flex;
  justify-content:center;
  align-items:center;
  flex-direction:column;
- z-index:9999;
- animation:hideIntro 1s ease 2s forwards;
+ z-index:4000;
+ animation:hideIntro .8s ease 1.5s forwards;
 }
 
-.intro h1 {
+.intro-mark{
+ width:84px;
+ height:84px;
+ border:1px solid rgba(212,173,99,.7);
+ border-radius:25px;
+ display:grid;
+ place-items:center;
  color:var(--gold);
- font-size:35px;
+ font:800 30px 'Playfair Display',serif;
+ animation:markPulse 1.2s ease-in-out infinite alternate;
+}
+
+.intro p{
+ color:#fff;
+ letter-spacing:4px;
+ font-size:10px;
+ margin-top:20px;
  text-align:center;
 }
 
-.intro p {
- color:white;
- letter-spacing:4px;
- font-size:12px;
- margin-top:10px;
-}
-
-@keyframes hideIntro {
- to {
+@keyframes hideIntro{
+ to{
   opacity:0;
   visibility:hidden;
+  pointer-events:none;
  }
 }
 
-/* NAVIGATION */
+@keyframes markPulse{
+ to{
+  transform:scale(1.08) rotate(4deg);
+  box-shadow:0 0 35px #d4ad6340;
+ }
+}
 
-header {
+/* HEADER */
+
+header{
  position:sticky;
  top:0;
  z-index:1000;
- background:rgba(16,60,46,.97);
- backdrop-filter:blur(12px);
- box-shadow:0 4px 20px rgba(0,0,0,.12);
+ background:rgba(9,41,31,.94);
+ backdrop-filter:blur(16px);
+ box-shadow:0 4px 25px #00000018;
 }
 
-nav {
+nav{
  min-height:78px;
  display:flex;
  justify-content:space-between;
@@ -168,40 +200,38 @@ nav {
  gap:20px;
 }
 
-.logo {
+.logo{
  color:var(--gold);
- font-family:'Playfair Display',serif;
- font-size:23px;
- font-weight:800;
- line-height:1.2;
+ font:800 24px 'Playfair Display',serif;
+ line-height:1.1;
 }
 
-.logo span {
+.logo span{
  display:block;
- color:white;
- font-family:'DM Sans',sans-serif;
- font-size:9px;
+ color:#fff;
+ font:700 9px 'DM Sans',sans-serif;
  letter-spacing:2px;
+ margin-top:5px;
 }
 
-.nav-links {
+.nav-links{
  display:flex;
- gap:18px;
+ gap:17px;
  list-style:none;
  align-items:center;
- font-size:13px;
- color:white;
+ color:#fff;
+ font-size:12px;
 }
 
-.nav-links a {
- transition:.3s;
+.nav-links a{
+ transition:.25s;
 }
 
-.nav-links a:hover {
+.nav-links a:hover{
  color:var(--gold);
 }
 
-.nav-button {
+.nav-button{
  background:var(--gold);
  color:var(--green)!important;
  padding:10px 18px;
@@ -209,526 +239,668 @@ nav {
  font-weight:800;
 }
 
-/* HERO */
+.menu-toggle{
+ display:none;
+ border:1px solid #ffffff55;
+ background:transparent;
+ color:white;
+ border-radius:10px;
+ padding:8px 12px;
+ font-size:22px;
+ cursor:pointer;
+}
 
-.hero {
- min-height:690px;
+/* HERO SECTION */
+
+.hero{
+ min-height:710px;
  display:flex;
  align-items:center;
  position:relative;
+ isolation:isolate;
  overflow:hidden;
  background:
- linear-gradient(110deg,rgba(5,35,25,.93),rgba(16,60,46,.68)),
- url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=2000&q=85');
- background-size:cover;
- background-position:center;
+ linear-gradient(110deg,rgba(5,35,25,.96),rgba(16,60,46,.72)),
+ url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=2000&q=85') center/cover;
  color:white;
 }
 
-.hero::before,
-.hero::after {
+.hero:before,
+.hero:after{
  content:"";
  position:absolute;
- width:450px;
- height:450px;
- border:1px solid rgba(212,173,99,.25);
+ border:1px solid #d4ad6340;
  border-radius:50%;
- animation:orbit 18s linear infinite;
+ z-index:-1;
+ pointer-events:none;
 }
 
-.hero::before {
- right:-100px;
- top:-100px;
+.hero:before{
+ width:560px;
+ height:560px;
+ right:-130px;
+ top:-130px;
+ animation:orbit 28s linear infinite;
 }
 
-.hero::after {
- right:100px;
- bottom:-300px;
- animation-direction:reverse;
+.hero:after{
+ width:370px;
+ height:370px;
+ right:80px;
+ bottom:-220px;
+ animation:orbit 22s linear infinite reverse;
 }
 
-@keyframes orbit {
- from {transform:rotate(0deg) scale(1);}
- to {transform:rotate(360deg) scale(1.2);}
+.hero-glow{
+ position:absolute;
+ width:420px;
+ height:420px;
+ right:13%;
+ top:17%;
+ background:#d4ad6314;
+ filter:blur(10px);
+ border-radius:50%;
+ animation:float 7s ease-in-out infinite;
 }
 
-.hero-content {
+.hero-content{
  position:relative;
  z-index:2;
  max-width:800px;
- padding:100px 0;
- animation:heroEnter 1.4s ease both;
+ padding:105px 0;
+ animation:heroEnter 1.1s .15s both;
 }
 
-@keyframes heroEnter {
- from {
-  opacity:0;
-  transform:translateY(45px);
+.eyebrow{
+ color:var(--gold);
+ letter-spacing:3px;
+ text-transform:uppercase;
+ font-size:11px;
+ font-weight:800;
+ margin-bottom:17px;
+}
+
+.hero h1{
+ font-size:clamp(42px,6.2vw,76px);
+ margin-bottom:24px;
+ letter-spacing:-1.5px;
+}
+
+.hero h1 span{
+ color:var(--gold);
+ text-shadow:0 8px 35px #d4ad6330;
+}
+
+.hero p{
+ font-size:18px;
+ color:#e5eee7;
+ max-width:680px;
+ margin-bottom:30px;
+}
+
+.button{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ gap:9px;
+ padding:14px 25px;
+ background:var(--gold);
+ color:var(--green);
+ border:1px solid var(--gold);
+ border-radius:30px;
+ font-weight:800;
+ margin:5px 8px 5px 0;
+ transition:.3s;
+ box-shadow:0 8px 22px #00000014;
+}
+
+.button:hover{
+ background:white;
+ border-color:white;
+ transform:translateY(-4px);
+ box-shadow:0 14px 28px #0003;
+}
+
+.button-outline{
+ background:transparent;
+ border-color:#ffffffa6;
+ color:white;
+ box-shadow:none;
+}
+
+.button-outline:hover{
+ color:var(--green);
+}
+
+.hero-badge{
+ display:inline-flex;
+ align-items:center;
+ gap:9px;
+ border:1px solid #ffffff40;
+ background:#ffffff12;
+ border-radius:30px;
+ padding:8px 14px;
+ margin-top:23px;
+ color:#e9eee9;
+ font-size:12px;
+}
+
+.hero-badge:before{
+ content:"";
+ width:8px;
+ height:8px;
+ background:#8ed3a5;
+ border-radius:50%;
+ box-shadow:0 0 0 5px #8ed3a522;
+}
+
+/* ANIMATIONS */
+
+@keyframes orbit{
+ to{
+  transform:rotate(360deg) scale(1.12);
  }
- to {
+}
+
+@keyframes float{
+ 0%,100%{
+  transform:translateY(0);
+ }
+ 50%{
+  transform:translateY(-25px);
+ }
+}
+
+@keyframes heroEnter{
+ from{
+  opacity:0;
+  transform:translateY(35px);
+ }
+ to{
   opacity:1;
   transform:translateY(0);
  }
 }
 
-.eyebrow {
- color:var(--gold);
- letter-spacing:3px;
- text-transform:uppercase;
- font-size:12px;
- font-weight:800;
- margin-bottom:18px;
-}
-
-.hero h1 {
- font-size:clamp(40px,6vw,72px);
- margin-bottom:25px;
-}
-
-.hero h1 span {
- color:var(--gold);
-}
-
-.hero p {
- font-size:18px;
- color:#e5eee7;
- max-width:680px;
- margin-bottom:32px;
-}
-
-.button {
- display:inline-block;
- padding:14px 27px;
- background:var(--gold);
- color:var(--green);
- border-radius:30px;
- font-weight:800;
- margin:5px 8px 5px 0;
- transition:.35s;
-}
-
-.button:hover {
- background:white;
- transform:translateY(-5px);
- box-shadow:0 10px 25px rgba(0,0,0,.2);
-}
-
-.button-outline {
- background:transparent;
- border:1px solid white;
- color:white;
-}
-
 /* MOVING TEXT */
 
-.marquee {
+.marquee{
  overflow:hidden;
  background:var(--gold);
  color:var(--green);
- padding:15px 0;
+ padding:13px 0;
  font-weight:800;
  white-space:nowrap;
 }
 
-.marquee-content {
+.marquee-content{
  display:inline-block;
- animation:marquee 30s linear infinite;
+ min-width:100%;
+ animation:marquee 32s linear infinite;
 }
 
-@keyframes marquee {
- from {transform:translateX(100%);}
- to {transform:translateX(-100%);}
+.marquee:hover .marquee-content{
+ animation-play-state:paused;
+}
+
+@keyframes marquee{
+ from{
+  transform:translateX(100%);
+ }
+ to{
+  transform:translateX(-100%);
+ }
 }
 
 /* SECTION HEADINGS */
 
-.section-title {
- max-width:760px;
+.section-title{
+ max-width:780px;
  text-align:center;
- margin:0 auto 50px;
+ margin:0 auto 48px;
 }
 
-.section-title h2 {
+.section-title h2{
  color:var(--green);
- font-size:clamp(30px,4vw,44px);
- margin-bottom:15px;
+ font-size:clamp(30px,4vw,45px);
+ margin-bottom:14px;
 }
 
-.section-title p {
+.section-title p{
  color:var(--grey);
 }
 
-.light-section {
+.light-section{
  background:var(--cream);
 }
 
-/* ANIMATIONS ON SCROLL */
+/* SCROLL REVEAL */
 
-.reveal {
+.reveal{
  opacity:0;
- transform:translateY(40px);
- transition:opacity .8s ease,transform .8s ease;
+ transform:translateY(32px);
+ transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1);
 }
 
-.reveal.visible {
+.reveal.visible{
  opacity:1;
  transform:translateY(0);
 }
 
 /* ABOUT */
 
-.about-grid {
+.about-grid{
  display:grid;
  grid-template-columns:1.1fr .9fr;
  gap:50px;
  align-items:center;
 }
 
-.about-text h2 {
+.about-text h2{
  color:var(--green);
- font-size:40px;
+ font-size:clamp(32px,4vw,43px);
  margin-bottom:20px;
 }
 
-.about-text p {
+.about-text p{
  color:var(--grey);
  margin-bottom:16px;
 }
 
-.about-box {
- background:linear-gradient(135deg,var(--green),var(--green2));
+.about-box{
+ background:linear-gradient(140deg,var(--green),var(--green2));
  color:white;
  padding:38px;
- border-radius:15px;
- box-shadow:0 15px 40px rgba(16,60,46,.18);
+ border-radius:20px;
+ box-shadow:var(--shadow);
+ position:relative;
+ overflow:hidden;
  transition:.4s;
 }
 
-.about-box:hover {
- transform:translateY(-8px);
+.about-box:after{
+ content:"GFCP";
+ position:absolute;
+ right:-10px;
+ bottom:-48px;
+ font:800 110px 'Playfair Display',serif;
+ color:#ffffff0b;
 }
 
-.about-box h3 {
+.about-box:hover{
+ transform:translateY(-7px);
+}
+
+.about-box h3{
  color:var(--gold);
  font-size:25px;
  margin-bottom:20px;
 }
 
-.about-box ul {
+.about-box ul{
  list-style:none;
+ position:relative;
+ z-index:1;
 }
 
-.about-box li {
- margin:12px 0;
+.about-box li{
+ margin:11px 0;
 }
 
-.about-box li::before {
+.about-box li:before{
  content:"✓ ";
  color:var(--gold);
  font-weight:900;
 }
 
-/* STATS */
+/* STATISTICS */
 
-.stats {
+.stats{
  background:var(--green);
  color:white;
- padding:55px 0;
+ padding:50px 0;
+ position:relative;
+ overflow:hidden;
 }
 
-.stats-grid {
+.stats:before{
+ content:"";
+ position:absolute;
+ inset:0;
+ background:
+ radial-gradient(circle at 15% 50%,#d4ad6319,transparent 28%),
+ radial-gradient(circle at 85% 50%,#ffffff0d,transparent 25%);
+}
+
+.stats-grid{
+ position:relative;
  display:grid;
  grid-template-columns:repeat(3,1fr);
  text-align:center;
  gap:25px;
 }
 
-.stat h3 {
+.stat h3{
  color:var(--gold);
- font-size:44px;
+ font-size:46px;
 }
 
-.stat p {
- font-size:14px;
+.stat p{
+ font-size:13px;
+ color:#e1ebe4;
 }
 
-/* SERVICE CARDS */
+/* SERVICES */
 
-.services-grid {
+.services-grid{
  display:grid;
  grid-template-columns:repeat(3,1fr);
- gap:25px;
+ gap:22px;
 }
 
-.service-card {
- padding:32px;
+.service-card{
+ padding:30px;
  background:white;
- border-radius:14px;
- border:1px solid #e8eee8;
- box-shadow:0 5px 20px rgba(0,0,0,.04);
- transition:all .4s ease;
+ border-radius:17px;
+ border:1px solid var(--line);
+ box-shadow:0 5px 22px #00000005;
+ transition:all .35s ease;
  position:relative;
  overflow:hidden;
 }
 
-.service-card::before {
+.service-card:before{
  content:"";
  position:absolute;
  top:0;
  left:0;
  width:100%;
  height:4px;
- background:var(--gold);
+ background:linear-gradient(90deg,var(--gold),#f0dcae);
  transform:scaleX(0);
  transform-origin:left;
  transition:.4s;
 }
 
-.service-card:hover::before {
+.service-card:hover:before{
  transform:scaleX(1);
 }
 
-.service-card:hover {
- transform:translateY(-12px);
- box-shadow:0 18px 40px rgba(16,60,46,.13);
+.service-card:hover{
+ transform:translateY(-9px);
+ box-shadow:var(--shadow);
+ border-color:#d8e4da;
 }
 
-.service-icon {
- font-size:38px;
- margin-bottom:18px;
+.service-icon{
+ font-size:35px;
+ margin-bottom:15px;
  display:inline-block;
- transition:.4s;
+ transition:.35s;
 }
 
-.service-card:hover .service-icon {
- transform:scale(1.2) rotate(8deg);
+.service-card:hover .service-icon,
+.cert-card:hover .service-icon{
+ transform:scale(1.15) rotate(-7deg);
 }
 
-.service-card h3 {
+.service-card h3{
  color:var(--green);
- font-size:22px;
- margin-bottom:13px;
+ font-size:21px;
+ margin-bottom:11px;
 }
 
 .service-card p,
-.service-card li {
+.service-card li{
  color:var(--grey);
- font-size:14px;
+ font-size:13px;
 }
 
-.service-card ul {
- padding-left:19px;
- margin-top:12px;
+.service-card ul{
+ padding-left:18px;
+ margin-top:11px;
 }
 
-.service-card li {
- margin-bottom:7px;
+.service-card li{
+ margin-bottom:6px;
 }
 
 /* NUTRITION */
 
-.nutrition-section {
- background:#eaf1eb;
+.nutrition-section{
+ background:linear-gradient(135deg,#eaf1eb,#f7f6f0);
 }
 
-.nutrition-grid {
+.nutrition-grid{
  display:grid;
  grid-template-columns:1fr 1fr;
  gap:45px;
  align-items:center;
 }
 
-.nutrition-grid h2 {
+.nutrition-grid h2{
  color:var(--green);
- font-size:39px;
- margin-bottom:20px;
+ font-size:clamp(31px,4vw,42px);
+ margin-bottom:18px;
 }
 
-.nutrition-grid p {
+.nutrition-grid p{
  color:var(--grey);
- margin-bottom:15px;
+ margin-bottom:14px;
 }
 
-.nutrition-list {
+.nutrition-list{
  background:white;
- padding:35px;
- border-radius:15px;
- box-shadow:0 12px 35px rgba(0,0,0,.06);
+ padding:34px;
+ border-radius:18px;
+ box-shadow:var(--shadow);
+ border:1px solid #ffffff;
 }
 
-.nutrition-list h3 {
+.nutrition-list h3{
  color:var(--green);
  font-size:24px;
  margin-bottom:15px;
 }
 
-.nutrition-list ul {
+.nutrition-list ul{
  padding-left:20px;
  color:var(--grey);
 }
 
-.nutrition-list li {
- margin-bottom:9px;
+.nutrition-list li{
+ margin-bottom:8px;
 }
 
-/* CERTIFICATIONS */
+/* CERTIFICATION SUPPORT */
 
-.cert-grid {
+.cert-grid{
  display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:25px;
+ grid-template-columns:repeat(4,1fr);
+ gap:20px;
 }
 
-.cert-card {
+.cert-card{
  text-align:center;
- padding:38px 25px;
+ padding:32px 22px;
  background:var(--cream);
- border-radius:15px;
- transition:.4s;
+ border:1px solid transparent;
+ border-radius:17px;
+ transition:.35s;
+ position:relative;
+ overflow:hidden;
 }
 
-.cert-card:hover {
- transform:translateY(-10px);
+.cert-card:hover{
+ transform:translateY(-9px);
  background:#edf3ed;
- box-shadow:0 15px 35px rgba(0,0,0,.08);
+ border-color:#dce8dd;
+ box-shadow:var(--shadow);
 }
 
-.cert-card h3 {
+.cert-card h3{
  color:var(--green);
- font-size:23px;
- margin-bottom:12px;
+ font-size:21px;
+ margin-bottom:11px;
 }
 
-.cert-card p {
+.cert-card p{
  color:var(--grey);
- font-size:14px;
- margin-bottom:10px;
+ font-size:13px;
+ margin-bottom:8px;
+}
+
+.cert-card strong{
+ color:var(--green);
 }
 
 /* EHS */
 
-.ehs-section {
+.ehs-section{
  background:linear-gradient(135deg,#09291f,#164e3a);
  color:white;
  position:relative;
  overflow:hidden;
 }
 
-.ehs-section .section-title h2 {
+.ehs-section:before{
+ content:"";
+ position:absolute;
+ width:500px;
+ height:500px;
+ border:1px solid #d4ad6320;
+ border-radius:50%;
+ top:-300px;
+ right:-100px;
+}
+
+.ehs-section .section-title h2{
  color:white;
 }
 
-.ehs-section .section-title p {
+.ehs-section .section-title p{
  color:#dce8df;
 }
 
-.ehs-grid {
+.ehs-grid{
  display:grid;
  grid-template-columns:repeat(3,1fr);
- gap:25px;
+ gap:22px;
+ position:relative;
 }
 
-.ehs-card {
- background:rgba(255,255,255,.08);
- border:1px solid rgba(255,255,255,.17);
- padding:30px;
- border-radius:14px;
- transition:.4s;
+.ehs-card{
+ background:#ffffff0d;
+ border:1px solid #ffffff26;
+ padding:28px;
+ border-radius:16px;
+ transition:.35s;
+ backdrop-filter:blur(5px);
 }
 
-.ehs-card:hover {
- background:rgba(255,255,255,.15);
- transform:translateY(-10px);
+.ehs-card:hover{
+ background:#ffffff18;
+ transform:translateY(-8px);
  border-color:var(--gold);
 }
 
-.ehs-card h3 {
+.ehs-card h3{
  color:var(--gold);
- font-size:22px;
- margin-bottom:13px;
+ font-size:21px;
+ margin-bottom:11px;
 }
 
-.ehs-card p {
+.ehs-card p{
  color:#e2ebe4;
- font-size:14px;
+ font-size:13px;
 }
 
 /* INDUSTRIES */
 
-.industries-grid {
+.industries-grid{
  display:grid;
  grid-template-columns:repeat(4,1fr);
+ gap:18px;
+}
+
+.industry{
+ padding:25px 14px;
+ background:var(--cream);
+ text-align:center;
+ border-radius:15px;
+ color:var(--green);
+ font-weight:700;
+ transition:.35s;
+ border:1px solid transparent;
+}
+
+.industry:hover{
+ transform:translateY(-7px);
+ background:var(--green);
+ color:white;
+ box-shadow:var(--shadow);
+}
+
+.industry span{
+ display:block;
+ font-size:33px;
+ margin-bottom:8px;
+ transition:.35s;
+}
+
+.industry:hover span{
+ transform:scale(1.15);
+}
+
+/* WHY CHOOSE US */
+
+.why-grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
  gap:20px;
 }
 
-.industry {
- padding:28px 15px;
- background:var(--cream);
- text-align:center;
- border-radius:12px;
- color:var(--green);
- font-weight:700;
- transition:.4s;
-}
-
-.industry:hover {
- transform:translateY(-8px);
- background:var(--green);
- color:white;
-}
-
-.industry span {
- display:block;
- font-size:35px;
- margin-bottom:8px;
-}
-
-/* WHY US */
-
-.why-grid {
- display:grid;
- grid-template-columns:repeat(2,1fr);
- gap:22px;
-}
-
-.why-card {
- padding:27px;
+.why-card{
+ padding:25px 27px;
  background:white;
+ border:1px solid var(--line);
  border-left:4px solid var(--gold);
- box-shadow:0 5px 20px rgba(0,0,0,.04);
+ border-radius:0 13px 13px 0;
+ box-shadow:0 5px 18px #00000004;
  transition:.3s;
 }
 
-.why-card:hover {
- transform:translateX(8px);
+.why-card:hover{
+ transform:translateX(7px);
+ box-shadow:var(--shadow);
 }
 
-.why-card h3 {
+.why-card h3{
  color:var(--green);
  margin-bottom:8px;
 }
 
-.why-card p {
+.why-card p{
  color:var(--grey);
- font-size:14px;
+ font-size:13px;
 }
 
-/* APPROACH */
+/* OUR APPROACH */
 
-.approach-grid {
+.approach-grid{
  display:grid;
  grid-template-columns:repeat(4,1fr);
- gap:20px;
+ gap:18px;
 }
 
-.approach-card {
+.approach-card{
  text-align:center;
- padding:25px 15px;
+ padding:24px 14px;
 }
 
-.approach-number {
- width:55px;
- height:55px;
+.approach-number{
+ width:58px;
+ height:58px;
  background:var(--gold);
  color:var(--green);
  border-radius:50%;
@@ -737,197 +909,307 @@ nav {
  align-items:center;
  font-size:22px;
  font-weight:900;
- margin:0 auto 18px;
- transition:.4s;
+ margin:0 auto 17px;
+ transition:.45s;
+ box-shadow:0 7px 18px #d4ad6340;
 }
 
-.approach-card:hover .approach-number {
- transform:rotate(360deg);
+.approach-card:hover .approach-number{
+ transform:rotate(360deg) scale(1.08);
 }
 
-.approach-card h3 {
+.approach-card h3{
  color:var(--green);
- margin-bottom:10px;
+ margin-bottom:9px;
 }
 
-.approach-card p {
+.approach-card p{
  color:var(--grey);
- font-size:14px;
+ font-size:13px;
 }
 
 /* CALL TO ACTION */
 
-.cta {
+.cta{
  background:
- linear-gradient(rgba(9,41,31,.92),rgba(9,41,31,.92)),
- url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=85');
- background-size:cover;
- background-position:center;
+ linear-gradient(#09291feF,#09291feF),
+ url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=85') center/cover;
  text-align:center;
  color:white;
+ position:relative;
+ overflow:hidden;
 }
 
-.cta h2 {
+.cta h2{
  color:var(--gold);
- font-size:clamp(32px,4vw,46px);
- margin-bottom:18px;
+ font-size:clamp(31px,4vw,47px);
+ margin-bottom:17px;
 }
 
-.cta p {
- max-width:750px;
- margin:0 auto 25px;
+.cta p{
+ max-width:760px;
+ margin:0 auto 24px;
  color:#e4eee6;
 }
 
 /* CONTACT */
 
-.contact-section {
+.contact-section{
  background:var(--cream);
 }
 
-.contact-box {
- background:var(--green);
+.contact-box{
+ background:linear-gradient(135deg,var(--green),#174e3a);
  color:white;
- border-radius:18px;
- padding:55px 30px;
+ border-radius:22px;
+ padding:52px 30px;
  text-align:center;
- box-shadow:0 15px 40px rgba(0,0,0,.1);
+ box-shadow:0 20px 55px #103c2e25;
+ position:relative;
+ overflow:hidden;
 }
 
-.contact-box h2 {
+.contact-box:before{
+ content:"";
+ position:absolute;
+ width:300px;
+ height:300px;
+ border:1px solid #d4ad6330;
+ border-radius:50%;
+ top:-210px;
+ left:-70px;
+}
+
+.contact-box h2{
+ position:relative;
  color:var(--gold);
- font-size:38px;
- margin-bottom:15px;
+ font-size:clamp(30px,4vw,40px);
+ margin-bottom:14px;
 }
 
-.contact-box p {
+.contact-box p{
+ position:relative;
  color:#e4eee6;
- margin-bottom:12px;
+ margin-bottom:11px;
 }
 
-.contact-details {
- margin:25px 0;
+.contact-details{
+ position:relative;
+ margin:24px 0;
  line-height:2.2;
 }
 
-.contact-details a {
+.contact-details a{
  color:var(--gold);
+ overflow-wrap:anywhere;
 }
 
 /* FOOTER */
 
-footer {
+footer{
  background:#071f17;
  color:#dce5df;
- padding:35px 0;
+ padding:32px 0;
  text-align:center;
- font-size:13px;
+ font-size:12px;
 }
 
-footer strong {
+footer strong{
  color:var(--gold);
 }
 
-/* WHATSAPP */
+/* FLOATING BUTTONS */
 
-.whatsapp-float {
+.whatsapp-float{
  position:fixed;
- bottom:25px;
- right:25px;
- width:62px;
- height:62px;
+ bottom:24px;
+ right:24px;
+ width:58px;
+ height:58px;
  background:#25D366;
  color:white;
  border-radius:50%;
  display:flex;
  justify-content:center;
  align-items:center;
- font-size:29px;
+ font-size:26px;
  z-index:2000;
- box-shadow:0 5px 20px rgba(0,0,0,.25);
+ box-shadow:0 5px 20px #0003;
  animation:pulse 2s infinite;
 }
 
-@keyframes pulse {
- 0% {box-shadow:0 0 0 0 rgba(37,211,102,.7);}
- 70% {box-shadow:0 0 0 18px rgba(37,211,102,0);}
- 100% {box-shadow:0 0 0 0 rgba(37,211,102,0);}
+.top-float{
+ position:fixed;
+ bottom:92px;
+ right:31px;
+ width:44px;
+ height:44px;
+ background:var(--green);
+ color:white;
+ border:1px solid #ffffff44;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ z-index:1999;
+ opacity:0;
+ visibility:hidden;
+ transform:translateY(10px);
+ transition:.3s;
 }
 
-/* RESPONSIVE */
+.top-float.show{
+ opacity:1;
+ visibility:visible;
+ transform:translateY(0);
+}
 
-@media(max-width:950px) {
- .nav-links {
+@keyframes pulse{
+ 0%{
+  box-shadow:0 0 0 0 #25d366aa;
+ }
+ 70%{
+  box-shadow:0 0 0 17px #25d36600;
+ }
+ 100%{
+  box-shadow:0 0 0 0 #25d36600;
+ }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:1000px){
+
+ .nav-links{
   gap:10px;
   font-size:11px;
  }
 
- .services-grid,
- .ehs-grid {
+ .cert-grid{
   grid-template-columns:repeat(2,1fr);
  }
 
- .industries-grid {
+ .services-grid,
+ .ehs-grid{
   grid-template-columns:repeat(2,1fr);
  }
 }
 
-@media(max-width:700px) {
- nav {
-  flex-direction:column;
-  padding:15px 0;
- }
+@media(max-width:760px){
 
- .nav-links {
+ nav{
+  min-height:70px;
   flex-wrap:wrap;
-  justify-content:center;
+  padding:12px 0;
  }
 
- .hero {
-  min-height:580px;
+ .menu-toggle{
+  display:block;
  }
 
- .hero-content {
-  padding:70px 0;
+ .nav-links{
+  display:none;
+  flex-direction:column;
+  align-items:stretch;
+  width:100%;
+  padding:10px 0 16px;
+  font-size:14px;
+ }
+
+ .nav-links.open{
+  display:flex;
+ }
+
+ .nav-links a{
+  display:block;
+  padding:8px 5px;
+ }
+
+ .nav-button{
+  display:inline-block!important;
+  text-align:center;
+ }
+
+ .hero{
+  min-height:620px;
+ }
+
+ .hero-content{
+  padding:80px 0;
+ }
+
+ .hero p{
+  font-size:16px;
  }
 
  .about-grid,
- .nutrition-grid,
- .services-grid,
- .cert-grid,
- .ehs-grid,
- .stats-grid,
- .why-grid {
+ .nutrition-grid{
   grid-template-columns:1fr;
  }
 
- .industries-grid {
+ .services-grid,
+ .ehs-grid,
+ .stats-grid,
+ .why-grid{
+  grid-template-columns:1fr;
+ }
+
+ .industries-grid{
   grid-template-columns:repeat(2,1fr);
  }
 
- .approach-grid {
+ .approach-grid{
   grid-template-columns:repeat(2,1fr);
  }
 
- section {
-  padding:65px 0;
+ section{
+  padding:68px 0;
  }
 
- .contact-box {
+ .contact-box{
   padding:40px 20px;
+ }
+}
+
+@media(max-width:440px){
+
+ .cert-grid{
+  grid-template-columns:1fr;
+ }
+
+ .hero h1{
+  font-size:41px;
+ }
+
+ .button{
+  padding:12px 18px;
+  font-size:13px;
+ }
+
+ .logo{
+  font-size:21px;
+ }
+
+ .logo span{
+  font-size:8px;
  }
 }
 
 /* REDUCED MOTION ACCESSIBILITY */
 
-@media(prefers-reduced-motion:reduce) {
+@media(prefers-reduced-motion:reduce){
+
  *,
  *::before,
- *::after {
+ *::after{
   animation-duration:.01ms!important;
   animation-iteration-count:1!important;
   scroll-behavior:auto!important;
   transition-duration:.01ms!important;
+ }
+
+ .reveal{
+  opacity:1;
+  transform:none;
  }
 }
 </style>
@@ -935,10 +1217,14 @@ footer strong {
 
 <body>
 
+<!-- READING PROGRESS -->
+
+<div class="progress" id="progress"></div>
+
 <!-- INTRO ANIMATION -->
 
-<div class="intro">
- <h1>GFCP</h1>
+<div class="intro" aria-label="Global Food Compliance Partners loading">
+ <div class="intro-mark">GFCP</div>
  <p>GLOBAL FOOD COMPLIANCE PARTNERS</p>
 </div>
 
@@ -953,7 +1239,14 @@ footer strong {
     <span>GLOBAL FOOD COMPLIANCE PARTNERS</span>
    </a>
 
-   <ul class="nav-links">
+   <button class="menu-toggle"
+           id="menuToggle"
+           aria-label="Open navigation menu"
+           aria-expanded="false">
+    ☰
+   </button>
+
+   <ul class="nav-links" id="navLinks">
     <li><a href="#home">Home</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
@@ -968,9 +1261,12 @@ footer strong {
  </div>
 </header>
 
-<!-- HERO -->
+<!-- HERO SECTION -->
 
 <section class="hero" id="home">
+
+ <div class="hero-glow"></div>
+
  <div class="container">
   <div class="hero-content">
 
@@ -990,8 +1286,17 @@ footer strong {
     We turn complex compliance requirements into practical business solutions.
    </p>
 
-   <a href="#services" class="button">Explore Our Services →</a>
-   <a href="#contact" class="button button-outline">Let's Connect</a>
+   <a href="#services" class="button">
+    Explore Our Services <span>→</span>
+   </a>
+
+   <a href="#contact" class="button button-outline">
+    Let's Connect
+   </a>
+
+   <div class="hero-badge">
+    Independent consultancy · India & international support
+   </div>
 
   </div>
  </div>
@@ -1088,17 +1393,21 @@ footer strong {
  <div class="container">
 
   <div class="section-title reveal">
+
    <div class="eyebrow">What We Do</div>
+
    <h2>Our Consultancy Services</h2>
+
    <p>
     Comprehensive regulatory, food safety, quality and compliance
     solutions designed to support businesses at every stage.
    </p>
+
   </div>
 
   <div class="services-grid">
 
-   <div class="service-card reveal">
+   <article class="service-card reveal">
     <div class="service-icon">📋</div>
     <h3>Food Regulatory Affairs</h3>
     <p>Regulatory guidance and documentation support.</p>
@@ -1109,9 +1418,9 @@ footer strong {
      <li>Regulatory documentation</li>
      <li>Export regulatory support</li>
     </ul>
-   </div>
+   </article>
 
-   <div class="service-card reveal">
+   <article class="service-card reveal">
     <div class="service-icon">🏷️</div>
     <h3>Food Labelling & Packaging</h3>
     <p>Review of food labels and packaging declarations.</p>
@@ -1122,9 +1431,9 @@ footer strong {
      <li>Nutrition information review</li>
      <li>Claims and artwork verification</li>
     </ul>
-   </div>
+   </article>
 
-   <div class="service-card reveal">
+   <article class="service-card reveal">
     <div class="service-icon">🧪</div>
     <h3>Nutritional Value Assessment</h3>
     <p>Formulation-based nutritional assessment and review.</p>
@@ -1135,9 +1444,9 @@ footer strong {
      <li>Laboratory report interpretation</li>
      <li>Nutrition claims assessment</li>
     </ul>
-   </div>
+   </article>
 
-   <div class="service-card reveal">
+   <article class="service-card reveal">
     <div class="service-icon">🛡️</div>
     <h3>Food Safety & Quality</h3>
     <p>Development and improvement of food safety systems.</p>
@@ -1148,9 +1457,9 @@ footer strong {
      <li>SOPs and work instructions</li>
      <li>Traceability and recall systems</li>
     </ul>
-   </div>
+   </article>
 
-   <div class="service-card reveal">
+   <article class="service-card reveal">
     <div class="service-icon">🔍</div>
     <h3>Certification & Audit Readiness</h3>
     <p>Preparation and support for third-party audits.</p>
@@ -1161,9 +1470,9 @@ footer strong {
      <li>Internal audit support</li>
      <li>RCA and CAPA implementation</li>
     </ul>
-   </div>
+   </article>
 
-   <div class="service-card reveal">
+   <article class="service-card reveal">
     <div class="service-icon">🌍</div>
     <h3>International Compliance</h3>
     <p>Support for businesses entering international markets.</p>
@@ -1175,9 +1484,9 @@ footer strong {
      <li>Dubai Municipality documentation</li>
      <li>GACC export documentation</li>
     </ul>
-   </div>
+   </article>
 
-   <div class="service-card reveal">
+   <article class="service-card reveal">
     <div class="service-icon">📦</div>
     <h3>Export Documentation</h3>
     <p>Regulatory and technical documentation assistance.</p>
@@ -1188,9 +1497,9 @@ footer strong {
      <li>Ingredient compliance assessment</li>
      <li>Customer questionnaires</li>
     </ul>
-   </div>
+   </article>
 
-   <div class="service-card reveal">
+   <article class="service-card reveal">
     <div class="service-icon">🏭</div>
     <h3>Hygiene & Pre-Audit Readiness</h3>
     <p>Practical support for manufacturing facilities.</p>
@@ -1201,9 +1510,9 @@ footer strong {
      <li>Documentation verification</li>
      <li>Corrective action follow-up</li>
     </ul>
-   </div>
+   </article>
 
-   <div class="service-card reveal">
+   <article class="service-card reveal">
     <div class="service-icon">🤝</div>
     <h3>Compliance Advisory</h3>
     <p>Ongoing technical and regulatory guidance.</p>
@@ -1214,7 +1523,7 @@ footer strong {
      <li>Customer audit support</li>
      <li>Continuous improvement</li>
     </ul>
-   </div>
+   </article>
 
   </div>
  </div>
@@ -1223,6 +1532,7 @@ footer strong {
 <!-- NUTRITION -->
 
 <section id="nutrition" class="nutrition-section">
+
  <div class="container nutrition-grid">
 
   <div class="reveal">
@@ -1253,7 +1563,9 @@ footer strong {
   </div>
 
   <div class="nutrition-list reveal">
+
    <h3>Our Scope Includes</h3>
+
    <ul>
     <li>Energy value calculations</li>
     <li>Protein assessment</li>
@@ -1267,69 +1579,74 @@ footer strong {
     <li>Nutrition panel and claims review</li>
     <li>Calculated versus tested value comparison</li>
    </ul>
+
   </div>
 
  </div>
 </section>
 
-<!-- CERTIFICATIONS -->
+<!-- CERTIFICATION SUPPORT -->
 
 <section id="certifications">
+
  <div class="container">
 
   <div class="section-title reveal">
+
    <div class="eyebrow">Certification Support</div>
+
    <h2>Ethical, Organic & Product Certification Support</h2>
+
    <p>
     Documentation, preparation and coordination support
     for businesses pursuing relevant product and ethical certifications.
    </p>
+
   </div>
 
   <div class="cert-grid">
 
-   <div class="cert-card reveal">
+   <article class="cert-card reveal">
     <div class="service-icon">☪️</div>
     <h3>Halal Certification</h3>
     <p>
      Ingredient assessment, documentation, manufacturing
      process review and certification readiness support.
     </p>
-   </div>
+   </article>
 
-   <div class="cert-card reveal">
+   <article class="cert-card reveal">
     <div class="service-icon">✡️</div>
     <h3>Kosher Certification</h3>
     <p>
      Ingredient documentation, manufacturing process review
      and certification preparation support.
     </p>
-   </div>
+   </article>
 
-   <div class="cert-card reveal">
+   <article class="cert-card reveal">
     <div class="service-icon">🌱</div>
     <h3>Vegan Certification</h3>
     <p>
-     Ingredient and processing assessment,
-     documentation and certification readiness support.
+     Ingredient and processing assessment, documentation
+     and certification readiness support.
     </p>
-   </div>
+   </article>
 
-   <div class="cert-card reveal">
+   <article class="cert-card reveal">
     <div class="service-icon">🌿</div>
     <h3>Organic Certification</h3>
     <p>
-     Support for organic certification documentation
-     and preparation under applicable Indian organic
-     certification systems.
+     Support for organic certification documentation and
+     preparation under applicable Indian organic certification systems.
     </p>
     <p><strong>NPOP | PGS-India</strong></p>
     <p>
-     Includes input and ingredient assessment, traceability,
-     supplier documentation, processing records, organic
-     labelling review and audit readiness.
+     Input and ingredient assessment, traceability,
+     supplier documentation, processing records,
+     organic labelling review and audit readiness.
     </p>
-   </div>
+   </article>
 
   </div>
  </div>
@@ -1338,20 +1655,25 @@ footer strong {
 <!-- EHS -->
 
 <section id="ehs" class="ehs-section">
+
  <div class="container">
 
   <div class="section-title reveal">
+
    <div class="eyebrow">Workplace & Environmental Compliance</div>
+
    <h2>Environment, Health & Safety (EHS)</h2>
+
    <p>
     Supporting organisations in strengthening workplace safety,
     environmental responsibility and management system compliance.
    </p>
+
   </div>
 
   <div class="ehs-grid">
 
-   <div class="ehs-card reveal">
+   <article class="ehs-card reveal">
     <div class="service-icon">🌿</div>
     <h3>Environmental Compliance</h3>
     <p>
@@ -1359,9 +1681,9 @@ footer strong {
      environmental aspects and impacts assessment,
      waste management and applicable requirements.
     </p>
-   </div>
+   </article>
 
-   <div class="ehs-card reveal">
+   <article class="ehs-card reveal">
     <div class="service-icon">🦺</div>
     <h3>Occupational Health & Safety</h3>
     <p>
@@ -1369,9 +1691,9 @@ footer strong {
      safety procedures, incident reporting and
      occupational health and safety documentation.
     </p>
-   </div>
+   </article>
 
-   <div class="ehs-card reveal">
+   <article class="ehs-card reveal">
     <div class="service-icon">📘</div>
     <h3>ISO 45001:2018</h3>
     <p>
@@ -1379,9 +1701,9 @@ footer strong {
      internal audit preparation and implementation
      support for Occupational Health & Safety Management Systems.
     </p>
-   </div>
+   </article>
 
-   <div class="ehs-card reveal">
+   <article class="ehs-card reveal">
     <div class="service-icon">📊</div>
     <h3>EHS Risk Assessment</h3>
     <p>
@@ -1389,9 +1711,9 @@ footer strong {
      workplace safety procedures, corrective actions
      and compliance monitoring documentation.
     </p>
-   </div>
+   </article>
 
-   <div class="ehs-card reveal">
+   <article class="ehs-card reveal">
     <div class="service-icon">🏢</div>
     <h3>SMETA Audit Readiness</h3>
     <p>
@@ -1399,16 +1721,16 @@ footer strong {
      including documentation review, gap assessment
      and corrective action readiness.
     </p>
-   </div>
+   </article>
 
-   <div class="ehs-card reveal">
+   <article class="ehs-card reveal">
     <div class="service-icon">🎓</div>
     <h3>Training & Awareness</h3>
     <p>
      Employee awareness programmes, workplace safety practices,
      hygiene awareness and management system implementation.
     </p>
-   </div>
+   </article>
 
   </div>
  </div>
@@ -1417,27 +1739,63 @@ footer strong {
 <!-- INDUSTRIES -->
 
 <section id="industries" class="light-section">
+
  <div class="container">
 
   <div class="section-title reveal">
+
    <div class="eyebrow">Industry Experience</div>
+
    <h2>Industries We Serve</h2>
+
    <p>
     Supporting diverse businesses across the food manufacturing
     and supply chain ecosystem.
    </p>
+
   </div>
 
   <div class="industries-grid">
 
-   <div class="industry reveal"><span>🥫</span>Food Processing</div>
-   <div class="industry reveal"><span>🥤</span>Beverages & Water</div>
-   <div class="industry reveal"><span>🍪</span>Snacks & Bakery</div>
-   <div class="industry reveal"><span>🌶️</span>Spices & Ingredients</div>
-   <div class="industry reveal"><span>🍵</span>Tea & Coffee</div>
-   <div class="industry reveal"><span>🐟</span>Seafood</div>
-   <div class="industry reveal"><span>🥭</span>Fruits & Vegetables</div>
-   <div class="industry reveal"><span>🌍</span>Importers & Exporters</div>
+   <div class="industry reveal">
+    <span>🥫</span>
+    Food Processing
+   </div>
+
+   <div class="industry reveal">
+    <span>🥤</span>
+    Beverages & Water
+   </div>
+
+   <div class="industry reveal">
+    <span>🍪</span>
+    Snacks & Bakery
+   </div>
+
+   <div class="industry reveal">
+    <span>🌶️</span>
+    Spices & Ingredients
+   </div>
+
+   <div class="industry reveal">
+    <span>🍵</span>
+    Tea & Coffee
+   </div>
+
+   <div class="industry reveal">
+    <span>🐟</span>
+    Seafood
+   </div>
+
+   <div class="industry reveal">
+    <span>🥭</span>
+    Fruits & Vegetables
+   </div>
+
+   <div class="industry reveal">
+    <span>🌍</span>
+    Importers & Exporters
+   </div>
 
   </div>
  </div>
@@ -1446,15 +1804,20 @@ footer strong {
 <!-- WHY CHOOSE US -->
 
 <section>
+
  <div class="container">
 
   <div class="section-title reveal">
+
    <div class="eyebrow">Why Choose GFCP</div>
+
    <h2>Practical Compliance. Sustainable Results.</h2>
+
    <p>
     We believe compliance should be practical,
     understandable and integrated into business operations.
    </p>
+
   </div>
 
   <div class="why-grid">
@@ -1498,15 +1861,20 @@ footer strong {
 <!-- OUR APPROACH -->
 
 <section class="light-section">
+
  <div class="container">
 
   <div class="section-title reveal">
+
    <div class="eyebrow">Our Methodology</div>
+
    <h2>Our Approach</h2>
+
    <p>
     A structured approach to identifying compliance gaps
     and supporting sustainable improvements.
    </p>
+
   </div>
 
   <div class="approach-grid">
@@ -1514,25 +1882,33 @@ footer strong {
    <div class="approach-card reveal">
     <div class="approach-number">1</div>
     <h3>Understand</h3>
-    <p>Understand operations, products and regulatory requirements.</p>
+    <p>
+     Understand operations, products and regulatory requirements.
+    </p>
    </div>
 
    <div class="approach-card reveal">
     <div class="approach-number">2</div>
     <h3>Assess</h3>
-    <p>Review existing systems and identify compliance gaps.</p>
+    <p>
+     Review existing systems and identify compliance gaps.
+    </p>
    </div>
 
    <div class="approach-card reveal">
     <div class="approach-number">3</div>
     <h3>Implement</h3>
-    <p>Develop documentation and support corrective actions.</p>
+    <p>
+     Develop documentation and support corrective actions.
+    </p>
    </div>
 
    <div class="approach-card reveal">
     <div class="approach-number">4</div>
     <h3>Improve</h3>
-    <p>Support continuous improvement and audit readiness.</p>
+    <p>
+     Support continuous improvement and audit readiness.
+    </p>
    </div>
 
   </div>
@@ -1542,6 +1918,7 @@ footer strong {
 <!-- CALL TO ACTION -->
 
 <section class="cta">
+
  <div class="container reveal">
 
   <div class="eyebrow">Let's Move Forward Together</div>
@@ -1555,7 +1932,9 @@ footer strong {
    GFCP is ready to support your journey.
   </p>
 
-  <a href="#contact" class="button">Connect With Our Team →</a>
+  <a href="#contact" class="button">
+   Connect With Our Team →
+  </a>
 
  </div>
 </section>
@@ -1563,6 +1942,7 @@ footer strong {
 <!-- CONTACT -->
 
 <section id="contact" class="contact-section">
+
  <div class="container">
 
   <div class="contact-box reveal">
@@ -1593,7 +1973,9 @@ footer strong {
      </a>
     </p>
 
-    <p>India | Supporting Businesses Internationally</p>
+    <p>
+     India | Supporting Businesses Internationally
+    </p>
 
    </div>
 
@@ -1615,21 +1997,26 @@ footer strong {
 <!-- FOOTER -->
 
 <footer>
+
  <div class="container">
 
-  <p><strong>GLOBAL FOOD COMPLIANCE PARTNERS</strong></p>
-
-  <p>Your Partner in Food Safety, Quality & Regulatory Compliance.</p>
+  <p>
+   <strong>GLOBAL FOOD COMPLIANCE PARTNERS</strong>
+  </p>
 
   <p>
-   © <span id="year"></span> Global Food Compliance Partners.
-   All Rights Reserved.
+   Your Partner in Food Safety, Quality & Regulatory Compliance.
+  </p>
+
+  <p>
+   © <span id="year"></span>
+   Global Food Compliance Partners. All Rights Reserved.
   </p>
 
  </div>
 </footer>
 
-<!-- WHATSAPP FLOATING BUTTON -->
+<!-- FLOATING WHATSAPP BUTTON -->
 
 <a href="https://wa.me/919821930659"
    class="whatsapp-float"
@@ -1639,7 +2026,16 @@ footer strong {
  ☎
 </a>
 
-<!-- ANIMATION SCRIPT -->
+<!-- BACK TO TOP -->
+
+<a href="#home"
+   class="top-float"
+   id="topFloat"
+   aria-label="Back to top">
+ ↑
+</a>
+
+<!-- ANIMATION AND INTERACTION SCRIPT -->
 
 <script>
 
@@ -1647,49 +2043,163 @@ footer strong {
 document.getElementById("year").textContent =
  new Date().getFullYear();
 
-// Scroll reveal animation
-const revealObserver = new IntersectionObserver((entries)=>{
- entries.forEach(entry=>{
-  if(entry.isIntersecting){
-   entry.target.classList.add("visible");
-   revealObserver.unobserve(entry.target);
-  }
- });
-},{threshold:0.12});
+/* MOBILE NAVIGATION */
 
-document.querySelectorAll(".reveal").forEach(element=>{
- revealObserver.observe(element);
+const menuToggle =
+ document.getElementById("menuToggle");
+
+const navLinks =
+ document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+
+ const open = navLinks.classList.toggle("open");
+
+ menuToggle.setAttribute(
+  "aria-expanded",
+  String(open)
+ );
+
+ menuToggle.textContent =
+  open ? "✕" : "☰";
+
 });
 
-// Animated experience counter
-const counterObserver = new IntersectionObserver((entries)=>{
- entries.forEach(entry=>{
-  if(entry.isIntersecting){
+navLinks.querySelectorAll("a").forEach(link => {
 
-   const counter = entry.target;
-   const target = Number(counter.dataset.target);
-   const suffix = counter.dataset.suffix || "";
-   const duration = 1800;
-   const startTime = performance.now();
+ link.addEventListener("click", () => {
 
-   function updateCounter(now){
-    const progress = Math.min((now-startTime)/duration,1);
-    const eased = 1-Math.pow(1-progress,3);
-    counter.textContent = Math.floor(target*eased)+suffix;
+  navLinks.classList.remove("open");
 
-    if(progress<1){
-     requestAnimationFrame(updateCounter);
-    }
+  menuToggle.setAttribute(
+   "aria-expanded",
+   "false"
+  );
+
+  menuToggle.textContent = "☰";
+
+ });
+
+});
+
+/* SCROLL REVEAL ANIMATION */
+
+const revealObserver =
+ new IntersectionObserver((entries) => {
+
+  entries.forEach(entry => {
+
+   if(entry.isIntersecting){
+
+    const siblings = [
+     ...entry.target.parentElement.children
+    ].filter(el =>
+     el.classList.contains("reveal")
+    );
+
+    const index =
+     siblings.indexOf(entry.target);
+
+    entry.target.style.transitionDelay =
+     `${Math.min(index * 85,340)}ms`;
+
+    entry.target.classList.add("visible");
+
+    revealObserver.unobserve(entry.target);
+
    }
 
-   requestAnimationFrame(updateCounter);
-   counterObserver.unobserve(counter);
-  }
- });
-},{threshold:0.5});
+  });
 
-document.querySelectorAll(".counter").forEach(counter=>{
- counterObserver.observe(counter);
+ }, {
+  threshold:0.12
+ });
+
+document.querySelectorAll(".reveal").forEach(el => {
+ revealObserver.observe(el);
+});
+
+/* ANIMATED EXPERIENCE COUNTER */
+
+const counterObserver =
+ new IntersectionObserver((entries) => {
+
+  entries.forEach(entry => {
+
+   if(!entry.isIntersecting) return;
+
+   const counter = entry.target;
+
+   const target =
+    Number(counter.dataset.target);
+
+   const suffix =
+    counter.dataset.suffix || "";
+
+   const duration = 1600;
+
+   const start = performance.now();
+
+   function tick(now){
+
+    const progress =
+     Math.min((now-start)/duration,1);
+
+    const eased =
+     1-Math.pow(1-progress,3);
+
+    counter.textContent =
+     Math.floor(target*eased)+suffix;
+
+    if(progress<1){
+     requestAnimationFrame(tick);
+    }
+
+   }
+
+   requestAnimationFrame(tick);
+
+   counterObserver.unobserve(counter);
+
+  });
+
+ }, {
+  threshold:0.5
+ });
+
+document.querySelectorAll(".counter").forEach(el => {
+ counterObserver.observe(el);
+});
+
+/* READING PROGRESS AND BACK TO TOP */
+
+const progressBar =
+ document.getElementById("progress");
+
+const topFloat =
+ document.getElementById("topFloat");
+
+window.addEventListener("scroll", () => {
+
+ const scrollable =
+  document.documentElement.scrollHeight -
+  window.innerHeight;
+
+ const percent =
+  scrollable > 0
+   ? (window.scrollY/scrollable)*100
+   : 0;
+
+ progressBar.style.width =
+  percent + "%";
+
+ topFloat.classList.toggle(
+  "show",
+  window.scrollY > 500
+ );
+
+}, {
+ passive:true
 });
 
 </script>

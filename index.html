@@ -11,7 +11,6 @@
 <meta name="keywords" content="Food Regulatory Consultant, FSSAI Consultant, Food Safety Consultant, Food Labelling, HACCP, BRCGS, FSSC 22000, US FDA, FSMA, Food Export Compliance, Global Food Compliance Partners">
 
 <meta name="author" content="Global Food Compliance Partners">
-
 <meta name="theme-color" content="#123d2d">
 
 <meta name="google-site-verification" content="9ijzFgl5C0YkQ3pqbEHGYqId3H3d-KRX6tUjHb3OiUv4">
@@ -19,11 +18,8 @@
 <link rel="canonical" href="https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/">
 
 <meta property="og:title" content="Global Food Compliance Partners">
-
 <meta property="og:description" content="Your Partner in Food Safety, Quality & Regulatory Compliance.">
-
 <meta property="og:type" content="website">
-
 <meta property="og:url" content="https://globalfoodcompliance.sandeepkumarashoksharma.workers.dev/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -262,7 +258,7 @@ rgba(5,35,25,.96) 0%,
 rgba(16,60,46,.82) 45%,
 rgba(16,60,46,.38) 100%
 ),
-url('gfcp-food-banner.png')
+url('Food%20Safety%20Compliance%20Consultancy%20Website.png')
 center/cover no-repeat;
 
 background-attachment:scroll;
@@ -716,7 +712,7 @@ color:var(--muted);
 .cta{
 background:
 linear-gradient(120deg,rgba(9,48,33,.96),rgba(22,91,60,.94)),
-url('gfcp-food-banner.png') center/cover;
+url('Food%20Safety%20Compliance%20Consultancy%20Website.png') center/cover;
 padding:75px 20px;
 text-align:center;
 color:white;
@@ -1070,6 +1066,19 @@ grid-template-columns:1fr;
 }
 
 }
+
+@media(prefers-reduced-motion:reduce){
+html{
+scroll-behavior:auto;
+}
+
+.reveal{
+opacity:1;
+transform:none;
+transition:none;
+}
+}
+
 </style>
 
 <script type="application/ld+json">
@@ -1111,7 +1120,7 @@ grid-template-columns:1fr;
 </div>
 </a>
 
-<button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">☰</button>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
 
 <nav class="nav-links" id="navLinks">
 <a href="#home">Home</a>
@@ -1776,8 +1785,10 @@ menuToggle.addEventListener("click", function(){
 
 navLinks.classList.toggle("active");
 
-menuToggle.textContent =
-navLinks.classList.contains("active") ? "✕" : "☰";
+const isOpen = navLinks.classList.contains("active");
+
+menuToggle.textContent = isOpen ? "✕" : "☰";
+menuToggle.setAttribute("aria-expanded", String(isOpen));
 
 });
 
@@ -1790,6 +1801,7 @@ link.addEventListener("click", function(){
 
 navLinks.classList.remove("active");
 menuToggle.textContent = "☰";
+menuToggle.setAttribute("aria-expanded", "false");
 
 });
 
